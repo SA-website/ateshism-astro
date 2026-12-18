@@ -113,7 +113,7 @@ The Compact map encourages outsiders to see a block. Its citizens experience lay
 
 Other members benefit from these connections and ask whether integration too often means adopting Persian priorities. A northern minister can question why her capital contains so much Temple-owned commercial property. A Sogdian official can welcome expertise from Tehran while distrusting an investigation that appears imported.
 
-The Anousheh case carries this tension. Farah is Persian and based in Khorasan; the referral comes from Sogdiana. Jurisdiction can be agreed while trust is not.
+The Samarkand case carries this tension. Farah is Persian and based in Khorasan; the investigation takes her across the border into Sogdiana. Jurisdiction can be agreed while trust is not.
 
 ## Trade and transport
 
@@ -143,5 +143,5 @@ The [history of the Ateshi world](/history/) keeps those accounts beside the ins
 
 Farah first experiences the wider Compact materially during her 1999 train journey to Isfahan: a Baltic student with a sister working in Shiraz, a businessman using common trade papers, Persian fuel moving north and imported food in the dining car.
 
-The Anousheh referral later demonstrates its investigative reality. Records and authority travel across Sogdian and Persian institutions, but no treaty can make the communities involved interpret a famous Rose Mother in the same way.
+The Samarkand investigation later demonstrates its investigative reality. Records and authority travel across Sogdian and Persian institutions, but no treaty can make the communities involved interpret a famous Rose Mother in the same way.
 

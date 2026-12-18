@@ -123,7 +123,7 @@ A Rose can be a witness, complainant, institutional expert or subject of investi
 
 The female priesthood is connected to Ateshism's history and its doctrine of [Sacred Embodiment](/faith/body/), which traditionally gives particular religious authority to the female body. The earliest service community was also remembered through women.
 
-Men nevertheless occupy major lay roles throughout Temple life. By the novel's 2010 investigation, **male ordination** is an active theological and political argument. Traditionalists regard the Rose office as specifically female; reformers argue that divine immanence and embodied service cannot coherently exclude men from ordination.
+Men nevertheless occupy major lay roles throughout Temple life. By the novel's 2023 setting, **male ordination** is an active theological and political argument. Traditionalists regard the Rose office as specifically female; reformers argue that divine immanence and embodied service cannot coherently exclude men from ordination.
 
 The debate is not only about access to ceremony. Ordination affects voice, status, discipline and who may ultimately govern a vast religious system.
 

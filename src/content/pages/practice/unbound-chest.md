@@ -66,7 +66,7 @@ related:
   - "/faith/five-pillars/"
   - "/practice/temple-etiquette/"
   - "/society/"
-  - "/books/the-ashen-flame/"
+  - "/books/leave-her-name-clean/"
 cta:
   primaryLabel: "Explore Sacred Embodiment"
   primaryHref: "/faith/body/"

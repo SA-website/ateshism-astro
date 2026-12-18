@@ -77,7 +77,7 @@ related:
   - "/faith/debates-scholarship/"
 cta:
   primaryLabel: "Discover The Ashen Flame"
-  primaryHref: "/books/the-ashen-flame/"
+  primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Read Presence as Purification"
   secondaryHref: "/faith/presence/"
 ---

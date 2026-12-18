@@ -33,12 +33,12 @@ related:
   - "/faith/debates-scholarship/"
   - "/faith/book-of-hidden-flame/"
   - "/institutions/ash-order/"
-  - "/books/the-ashen-flame/"
+  - "/books/leave-her-name-clean/"
 cta:
   primaryLabel: "See Ateshism's own internal disputes"
   primaryHref: "/faith/debates-scholarship/"
-  secondaryLabel: "Discover The Ashen Flame"
-  secondaryHref: "/books/the-ashen-flame/"
+  secondaryLabel: "Discover Leave Her Name Clean"
+  secondaryHref: "/books/leave-her-name-clean/"
 ---
 
 *By Alexei Sassani*
@@ -49,7 +49,7 @@ Most fictional religions in fiction fail in the same specific way: they're hande
 
 Real religious traditions carry centuries of internal argument: disputed authorship, contested scripture, schisms, reform movements, and factions that read the same texts and reach incompatible conclusions. A fictional religion that skips all of that isn't simplified, it's unfinished — it's a religion with the argument surgically removed.
 
-When I built Ateshism for *The Ashen Flame*, the rule I kept coming back to was: **every doctrine needs at least one group of believers who read it differently, and at least one open question the tradition's own scholars haven't settled.** A few concrete techniques came out of that rule.
+When I built Ateshism for *Leave Her Name Clean*, the rule I kept coming back to was: **every doctrine needs at least one group of believers who read it differently, and at least one open question the tradition's own scholars haven't settled.** A few concrete techniques came out of that rule.
 
 ## Give your scripture a genuine authorship problem
 
@@ -71,4 +71,4 @@ This matters because a religion that has already answered every hard question ab
 
 Before I count a piece of doctrine as finished, I ask: *could two believers who both take this completely seriously reach different conclusions about what it means?* If the honest answer is no, the doctrine isn't done yet — it's a rule, not a belief.
 
-If you want to see how this plays out for one specific doctrine end to end — the argument, its strongest supporting case, and every objection I could construct against it, left genuinely unresolved rather than defeated — [Divine Immanence](/faith/divine-immanence/) is the fullest example on this site. And if the whole approach is what pulled you here, [*The Ashen Flame*](/books/the-ashen-flame/) is the novel that grew out of building this world in the first place.
+If you want to see how this plays out for one specific doctrine end to end — the argument, its strongest supporting case, and every objection I could construct against it, left genuinely unresolved rather than defeated — [Divine Immanence](/faith/divine-immanence/) is the fullest example on this site. And if the whole approach is what pulled you here, [*Leave Her Name Clean*](/books/leave-her-name-clean/) is the novel that grew out of building this world in the first place.

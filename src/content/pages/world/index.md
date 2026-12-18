@@ -96,7 +96,7 @@ East of Persia, school maps show:
 
 Uzbek and Tajik remain peoples and languages, but Uzbekistan and Tajikistan do not exist as states in this timeline. Afghanistan begins south of the Hindu Kush and is smaller than on real-world maps because Balkh and much of the northern plain belong to Bactria.
 
-The Anousheh referral enters Farah's office from the Samarkand district in Sogdiana, making Compact jurisdiction and Persian influence part of the case from its beginning.
+Farah's case begins in Samarkand, in Sogdiana, when she is sent across the border from Dargaz, making Compact jurisdiction and Persian influence part of it from the beginning.
 
 ## The Caucasus and Ararat
 

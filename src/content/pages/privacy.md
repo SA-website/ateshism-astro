@@ -29,7 +29,7 @@ about:
     description: "The privacy and cookie policy for Ateshism.com, a fictional worldbuilding site for the novel The Ashen Flame."
 related:
   - "/start/"
-  - "/books/the-ashen-flame/"
+  - "/books/leave-her-name-clean/"
 cta:
   primaryLabel: "Back to Start Here"
   primaryHref: "/start/"

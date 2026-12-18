@@ -37,7 +37,7 @@ mentions:
 related: ["/faith/mehr-arahita/", "/faith/book-of-hidden-flame/", "/faith/five-pillars/", "/faith/debates-scholarship/"]
 cta:
   primaryLabel: "Discover The Ashen Flame"
-  primaryHref: "/books/the-ashen-flame/"
+  primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Compare the Hidden Flame"
   secondaryHref: "/faith/book-of-hidden-flame/"
 ---

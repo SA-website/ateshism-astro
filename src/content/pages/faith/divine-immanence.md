@@ -73,7 +73,7 @@ related:
   - "/practice/unbound-chest/"
 cta:
   primaryLabel: "Discover The Ashen Flame"
-  primaryHref: "/books/the-ashen-flame/"
+  primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Explore the Five Pillars"
   secondaryHref: "/faith/five-pillars/"
 ---
@@ -604,7 +604,7 @@ The doctrine does not need every criticism to fail in order to mean something. I
 
 Its most demanding consequence can be stated without cosmic spectacle: if the Flame is already present, no one becomes negligible because the powerful find them inconvenient. Recognition begins where that sentence becomes costly to obey.
 
-Continue with [the Five Pillars](/faith/five-pillars/), [Sacred Embodiment](/faith/body/), [Consent as Cosmic Principle](/faith/consent/) or [*The Ashen Flame*](/books/the-ashen-flame/).
+Continue with [the Five Pillars](/faith/five-pillars/), [Sacred Embodiment](/faith/body/), [Consent as Cosmic Principle](/faith/consent/) or [*The Ashen Flame*](/books/leave-her-name-clean/).
 
 ## Real-world philosophical context
 

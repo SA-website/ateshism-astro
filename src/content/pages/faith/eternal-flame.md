@@ -41,7 +41,7 @@ mentions:
 related: ["/faith/what-is-ateshism/", "/faith/fire/", "/faith/five-pillars/", "/practice/wednesday/"]
 cta:
   primaryLabel: "Discover The Ashen Flame"
-  primaryHref: "/books/the-ashen-flame/"
+  primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Why fire?"
   secondaryHref: "/faith/fire/"
 ---

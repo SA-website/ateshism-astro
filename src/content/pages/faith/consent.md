@@ -37,7 +37,7 @@ mentions:
 related: ["/faith/five-pillars/", "/faith/body/", "/faith/hierarchy-of-love/", "/society/marriage/", "/institutions/ash-order/"]
 cta:
   primaryLabel: "Discover The Ashen Flame"
-  primaryHref: "/books/the-ashen-flame/"
+  primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Explore the Ash Order"
   secondaryHref: "/institutions/ash-order/"
 ---

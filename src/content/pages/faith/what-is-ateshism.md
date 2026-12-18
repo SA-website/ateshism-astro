@@ -45,7 +45,7 @@ mentions:
   - name: "The Ashen Flame"
     type: "Book"
     description: "A novel by Alexei Sassani set in the fictional Ateshi world."
-    url: "/books/the-ashen-flame/"
+    url: "/books/leave-her-name-clean/"
 related:
   - "/faith/five-pillars/"
   - "/faith/eternal-flame/"
@@ -53,7 +53,7 @@ related:
   - "/institutions/rose-mothers/"
 cta:
   primaryLabel: "Discover The Ashen Flame"
-  primaryHref: "/books/the-ashen-flame/"
+  primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Explore the Five Pillars"
   secondaryHref: "/faith/five-pillars/"
 ---
@@ -62,7 +62,7 @@ cta:
 
 Ateshism is a monotheistic religion built around the belief that the Divine is not remote from creation but present within it. Ateshis use the **Eternal Flame** as their central sign of that presence: not as a god, and not as an object of worship, but as an image of light, transformation and a fire that can be shared without being diminished.
 
-Its formal name is *Din-e Atezhan*, the **Faith of the Flame**. Its teachings shape private devotion, family life, law, education, public service and political argument across the Ateshi world. Across the novel's 1991 childhood setting and its principal 2010 investigation, Ateshism is both a living faith and a powerful institution whose ideals are tested by history, hierarchy and human behaviour.
+Its formal name is *Din-e Atezhan*, the **Faith of the Flame**. Its teachings shape private devotion, family life, law, education, public service and political argument across the Ateshi world. Across Farah's Tehran childhood and the 2023 investigation in Samarkand, Ateshism is both a living faith and a powerful institution whose ideals are tested by history, hierarchy and human behaviour.
 
 ## Ateshism at a glance
 
@@ -154,11 +154,11 @@ The faith is not presented as a utopia. Its ideals matter precisely because its 
 
 ## Ateshism in *The Ashen Flame*
 
-*The Ashen Flame* begins with **Farah Kianzad** as a child in Tehran in 1991. Its principal investigation begins in 2010, when Farah—now an Ash Mother—is assigned to examine institutional questions surrounding Anousheh, one of Ateshism's most revered modern figures.
+*Leave Her Name Clean* opens in Samarkand in February 2023, when **Farah Kianzad**, an Ash Mother, is called to a canal where a dead man is carrying her own letter. The woman he wrote about is Anousheh Vardani, one of Ateshism's most loved modern figures, who is forty days from being enthroned on the High Council. Farah's childhood in Tehran runs through the book.
 
 The religion is not background decoration. Its theology determines what people recognise as evidence, authority, love, violation and truth. Farah's investigation asks what happens when a civilisation possesses sophisticated language for accountability but may still be unwilling to apply it to the women it venerates.
 
-[Discover *The Ashen Flame*](/books/the-ashen-flame/) or continue with [The Five Pillars of Ateshism](/faith/five-pillars/).
+[Discover *The Ashen Flame*](/books/leave-her-name-clean/) or continue with [The Five Pillars of Ateshism](/faith/five-pillars/).
 
 ## Frequently asked questions
 
@@ -180,4 +180,4 @@ It has historically been led by women, particularly Rose Mothers, but the status
 
 ### When is *The Ashen Flame* set?
 
-The novel begins in 1991 and moves towards the Anousheh investigation in 2010, in an alternate world shaped by more than a millennium of Ateshi history.
+The novel is set in February 2023 and looks back to Farah's Tehran childhood, in an alternate world shaped by more than a millennium of Ateshi history.

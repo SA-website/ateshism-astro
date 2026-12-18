@@ -32,11 +32,11 @@ about:
 related:
   - "/blog/best-alternate-history-books/"
   - "/blog/how-to-build-fictional-religion/"
-  - "/books/the-ashen-flame/"
+  - "/books/leave-her-name-clean/"
   - "/world/persia/"
 cta:
-  primaryLabel: "Discover The Ashen Flame"
-  primaryHref: "/books/the-ashen-flame/"
+  primaryLabel: "Discover Leave Her Name Clean"
+  primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "See our best alternate-history picks"
   secondaryHref: "/blog/best-alternate-history-books/"
 ---
@@ -71,7 +71,7 @@ Novik's dragon-filled Napoleonic Wars, Kowal's meteor-accelerated space race —
 
 ### Institutional and theological alternate history
 
-The least common subgenre, and the one my own novel sits in. Instead of asking "what if this battle went differently," it asks "what if this belief, law or institution existed, and how would that reshape everything downstream of it over centuries." *The Ashen Flame* imagines a Persia whose entire trajectory — governance, law, gender roles, foreign policy — was reshaped by a single founding religious movement, Ateshism, rather than by any one battle or ruler. If that's the angle that interests you, the [Ateshism faith pages](/faith/what-is-ateshism/) go deep on how that one theological divergence was built to ripple outward, and [the world of Persia in the novel](/world/persia/) shows where it landed twelve centuries later.
+The least common subgenre, and the one my own novel sits in. Instead of asking "what if this battle went differently," it asks "what if this belief, law or institution existed, and how would that reshape everything downstream of it over centuries." *Leave Her Name Clean* imagines a Persia whose entire trajectory — governance, law, gender roles, foreign policy — was reshaped by a single founding religious movement, Ateshism, rather than by any one battle or ruler. If that's the angle that interests you, the [Ateshism faith pages](/faith/what-is-ateshism/) go deep on how that one theological divergence was built to ripple outward, and [the world of Persia in the novel](/world/persia/) shows where it landed twelve centuries later.
 
 ## A reading path, not just a list
 

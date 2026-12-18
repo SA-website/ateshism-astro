@@ -1,7 +1,7 @@
 ---
 title: "Start Here: The Ateshi World"
 seoTitle: "Start Here: A Guide to the Fictional Ateshi World"
-description: "New to The Ashen Flame? Begin with this spoiler-safe guide to fictional Ateshism, the Compact, Persia, Rose Mothers, Ash Mothers and Farah Kianzad."
+description: "New to Leave Her Name Clean? Begin with this spoiler-safe guide to fictional Ateshism, the Compact, Persia, Rose Mothers, Ash Mothers and Farah Kianzad."
 summary: "A spoiler-safe path through the people, places, beliefs and institutions of the Ateshi world, designed for readers before or after opening the novel."
 permalink: "/start/"
 section: "start"
@@ -19,7 +19,7 @@ follow: true
 primaryKeyword: "Ateshi world guide"
 secondaryKeywords:
   - "Ateshism guide"
-  - "The Ashen Flame world"
+  - "Leave Her Name Clean world"
   - "fictional Ateshi religion"
   - "Ateshi Compact"
   - "Ash Mothers"
@@ -33,7 +33,7 @@ breadcrumbs:
 about:
   - name: "The Ateshi world"
     type: "Place"
-    description: "The fictional alternate world in which The Ashen Flame is set."
+    description: "The fictional alternate world in which Leave Her Name Clean is set."
     url: "/world/"
 mentions:
   - name: "Ateshism"
@@ -44,19 +44,19 @@ related:
   - "/faith/what-is-ateshism/"
   - "/world/"
   - "/institutions/"
-  - "/books/the-ashen-flame/"
+  - "/books/leave-her-name-clean/"
 cta:
   primaryLabel: "Explore Ateshism"
   primaryHref: "/faith/what-is-ateshism/"
   secondaryLabel: "Discover the Novel"
-  secondaryHref: "/books/the-ashen-flame/"
+  secondaryHref: "/books/leave-her-name-clean/"
 ---
 
 > **Before you begin:** The Ateshi world is fictional. It uses recognisable geography and asks questions drawn from real human history, but Ateshism, its institutions and its alternate political development are invented.
 
 The quickest way into the Ateshi world is through three ideas: **the Flame, the Rose and the Ash**.
 
-The Flame is a sign of divine presence. Rose Mothers build and sustain religious life. Ash Mothers investigate what religious power does. *The Ashen Flame* begins when those three inheritances no longer tell the same reassuring story.
+The Flame is a sign of divine presence. Rose Mothers build and sustain religious life. Ash Mothers investigate what religious power does. *Leave Her Name Clean* begins when those three inheritances no longer tell the same reassuring story.
 
 This guide is safe to read before the novel.
 
@@ -100,17 +100,17 @@ The [Society and Culture](/society/) section explains family and partnership wit
 
 ## 5. Meet Farah
 
-[Farah Kianzad](/people/farah-kianzad/) grows up in Tehran. At nine, during spring 1991, she learns that a sentence can sound true because an adult needs it to be true. She later enters Ash formation, where investigators are taught to distinguish fact, testimony, inference, assumption and unknown.
+[Farah Kianzad](/people/farah-kianzad/) grows up in Tehran. At nine, in a courtyard in Tehran, she learns that a sentence can sound true because an adult needs it to be true. She later enters Ash formation, where investigators are taught to distinguish fact, testimony, inference, assumption and unknown.
 
-Her first posting takes her to Dargaz in northern Khorasan. By spring 2010 she is twenty-eight and has served there for six years. A referral concerning Mother Anousheh asks whether pastoral, professional and intimate roles have overlapped without adequate disclosure.
+Her first posting takes her to Dargaz in northern Khorasan. In February 2023, aged forty-two, she is sent to Samarkand, where a dead man is found carrying a letter she wrote. The woman he wrote about is forty days from being enthroned on the High Council.
 
 This is premise-level information, not a revelation of the investigation's conclusion.
 
 ## 6. Understand Anousheh's importance
 
-[Mother Anousheh](/people/anousheh/) is a charismatic senior Rose Mother whose work brought clinics, institutional attention and public hope to Khorasan. Devotional portraits describe her as Keeper of the Eastern Hearth. Supporters may ask her to carry names into the Flame.
+[Mother Anousheh](/people/anousheh/) is a Rose Mother loved across Sogdiana for founding the children's fever wards of the Vardani Foundation. Her portrait hangs on temple steps and in station kiosks, and people ask her to carry the names of the dead into the Flame.
 
-Her career was not built from fraud. That fact makes scrutiny harder rather than less necessary. The question at the novel's opening is not whether she accomplished good, but whether gratitude and reverence changed how people understood her power.
+Her wards are real, and so is the gratitude. The novel's opening asks what happens when an institution has to look into a woman nobody is allowed to touch.
 
 Her public dossier is limited to the novel's premise. Major discoveries remain behind spoiler controls or off the public page.
 
@@ -118,7 +118,7 @@ Her public dossier is limited to the novel's premise. Major discoveries remain b
 
 ### I want the story first
 
-Go to [*The Ashen Flame*](/books/the-ashen-flame/) or [read an extract](/books/the-ashen-flame/extract/). Return to the archive when a term or institution makes you curious.
+Go to [*Leave Her Name Clean*](/books/leave-her-name-clean/) or [read an extract](/books/leave-her-name-clean/extract/). Return to the archive when a term or institution makes you curious.
 
 ### I want the religion first
 

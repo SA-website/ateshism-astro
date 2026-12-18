@@ -1,8 +1,8 @@
 ---
 title: "Ateshism: The Ateshi World"
-seoTitle: "Ateshism: Explore the World of The Ashen Flame"
-description: "Enter the fictional Ateshi world of The Ashen Flame: explore its faith, people, institutions, history and the investigation at the novel's heart."
-summary: "The official reader archive for Ateshism and the alternate world of The Ashen Flame—a novel of faith, evidence, family and institutional power."
+seoTitle: "Ateshism: Explore the World of Leave Her Name Clean"
+description: "Enter the fictional Ateshi world of Leave Her Name Clean: explore its faith, people, institutions, history and the investigation at the novel's heart."
+summary: "The official reader archive for Ateshism and the alternate world of Leave Her Name Clean—a novel of faith, evidence, family and institutional power."
 permalink: "/"
 section: "start"
 pageType: "landing"
@@ -18,7 +18,7 @@ index: true
 follow: true
 primaryKeyword: "Ateshism"
 secondaryKeywords:
-  - "The Ashen Flame"
+  - "Leave Her Name Clean"
   - "Ateshi world"
   - "fictional religion"
   - "Alexei Sassani"
@@ -31,40 +31,40 @@ breadcrumbs:
 about:
   - name: "Ateshism"
     type: "DefinedTerm"
-    description: "The fictional religion and civilisation at the centre of The Ashen Flame."
+    description: "The fictional religion and civilisation at the centre of Leave Her Name Clean."
     url: "/faith/what-is-ateshism/"
 mentions:
-  - name: "The Ashen Flame"
+  - name: "Leave Her Name Clean"
     type: "Book"
     description: "A novel by Alexei Sassani set in the fictional Ateshi world."
-    url: "/books/the-ashen-flame/"
+    url: "/books/leave-her-name-clean/"
   - name: "Farah Kianzad"
     type: "Person"
     description: "The fictional Ash Mother who leads the novel's central investigation."
     url: "/people/farah-kianzad/"
 related:
   - "/start/"
-  - "/books/the-ashen-flame/"
+  - "/books/leave-her-name-clean/"
   - "/faith/what-is-ateshism/"
   - "/world/"
 cta:
-  primaryLabel: "Discover The Ashen Flame"
-  primaryHref: "/books/the-ashen-flame/"
+  primaryLabel: "Discover Leave Her Name Clean"
+  primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Enter the Ateshi World"
   secondaryHref: "/start/"
 ---
 
-> **A fictional world created by Alexei Sassani.** Ateshism, its history and its institutions are invented for *The Ashen Flame*. They are not a real religion or an account of real history.
+> **A fictional world created by Alexei Sassani.** Ateshism, its history and its institutions are invented for *Leave Her Name Clean*. They are not a real religion or an account of real history.
 
-## The Ashen Flame
+## Leave Her Name Clean
 
-**Khorasan, 2010. An investigator is asked to examine the legacy of one of Ateshism's most revered women.**
+**Samarkand, February 2023. A dead man, an investigator's own letter, and forty days until the woman he wrote about cannot be touched.**
 
-Farah Kianzad belongs to the Ash Order, an institution created to hold religious power accountable. Her assignment appears narrow: review conflicts surrounding Mother Anousheh's relationships and professional influence. The records instead open a question that reaches through law, family, devotion and the stories a civilisation tells about itself.
+Farah Kianzad belongs to the Ash Order, an institution created to hold religious power accountable. When a man is pulled from the Samarkand canal carrying a letter she wrote, she is ordered to attend and go home. Mother Anousheh Vardani, the most loved woman in Sogdiana, takes her seat on the High Council in forty days, and after that nobody can touch her.
 
-[*The Ashen Flame*](/books/the-ashen-flame/) is a literary fantasy and alternate-history novel about evidence, consent and what institutions owe the people who trusted them.
+[*Leave Her Name Clean*](/books/leave-her-name-clean/) is Book One of the Farah Kianzad Investigations: an alternate-history mystery about evidence, power and what institutions owe the people who trusted them. It is a complete rewrite of the novel first published as *The Ashen Flame*.
 
-[Read an extract](/books/the-ashen-flame/extract/) or begin with [the Ateshi world](/start/).
+[Read an extract](/books/leave-her-name-clean/extract/) or begin with [the Ateshi world](/start/).
 
 ## Start with Ateshism
 
@@ -86,7 +86,7 @@ The relationship between the two orders defines much of Ateshi public life: one 
 
 Farah grows up in an outer neighbourhood of Tehran, listening for what adults omit and counting broken courtyard tiles when the world refuses to add up. She studies institutional process, enters Ash formation and receives her first posting in Dargaz, northern Khorasan.
 
-By spring 2010, she is twenty-eight and in her sixth year there. A routine referral places Mother Anousheh's name on her desk. Fame is not evidence, her superior warns her. It is an accelerant.
+In February 2023, aged forty-two, she is in Samarkand when a dead man is found with her own letter in his pocket. Her superior's order is simple: attend, and do not investigate.
 
 [Read Farah Kianzad's non-spoiler dossier](/people/farah-kianzad/).
 
@@ -96,7 +96,7 @@ The Ateshi world is not one nation. [The Compact](/world/compact/) links Ateshi-
 
 - [Persia](/world/persia/) is one of its principal states and the country of Farah's birth.
 - Khorasan is Persia's northeastern highland province and the setting of Farah's first posting.
-- Sogdiana extends the story towards Samarkand and the institutional records that initiate the investigation.
+- Sogdiana is where the story takes place: Samarkand, its canal and its temple archive.
 - [The Ateshi world in 1991](/history/1991/) shows the childhood landscape from which Farah's ideas about family and truth emerge.
 - [The map](/world/map/) provides the geographical frame without pretending political borders explain every identity within them.
 
@@ -116,5 +116,5 @@ Newsletter subscribers will receive newly released documents, photographs and hi
 
 Ateshism.com can explain the faith, institutions and history. The story begins when those systems encounter a woman whose reputation has become almost impossible to separate from the people she helped.
 
-[Explore *The Ashen Flame*](/books/the-ashen-flame/) and meet the investigator required to separate fact, testimony, inference, assumption and the unknown.
+[Explore *Leave Her Name Clean*](/books/leave-her-name-clean/) and meet the investigator required to separate fact, testimony, inference, assumption and the unknown.
 

@@ -36,7 +36,7 @@ mentions:
 related: ["/faith/what-is-ateshism/", "/faith/five-pillars/", "/faith/eternal-flame/", "/faith/debates-scholarship/"]
 cta:
   primaryLabel: "Discover The Ashen Flame"
-  primaryHref: "/books/the-ashen-flame/"
+  primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Start with Ateshism"
   secondaryHref: "/faith/what-is-ateshism/"
 ---
@@ -45,7 +45,7 @@ cta:
 
 Ateshism begins with a simple claim whose consequences are anything but simple: the Divine is not absent from the world. It is present within bodies, matter, grief, desire, work and relationship. The **Eternal Flame** is the faith’s central sign of that immanence—not a god to be worshipped, but a model of light, transformation and presence shared without loss.
 
-This section explores the faith as believers, institutions and critics understand it across Farah's world, from her 1991 childhood to the principal investigation in 2010. It includes doctrine and devotion, but also disputes over scripture, gender, evidence, consent and religious authority. Ateshism is neither presented as a utopia nor reduced to its failures. Its ideals and contradictions belong on the same page.
+This section explores the faith as believers, institutions and critics understand it across Farah's world, from her Tehran childhood to the forty-day investigation of 2023. It includes doctrine and devotion, but also disputes over scripture, gender, evidence, consent and religious authority. Ateshism is neither presented as a utopia nor reduced to its failures. Its ideals and contradictions belong on the same page.
 
 ## Begin with the central beliefs
 

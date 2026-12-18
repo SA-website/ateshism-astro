@@ -73,7 +73,7 @@ related:
   - "/faith/debates-scholarship/"
 cta:
   primaryLabel: "Discover The Ashen Flame"
-  primaryHref: "/books/the-ashen-flame/"
+  primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Explore Divine Immanence"
   secondaryHref: "/faith/divine-immanence/"
 ---

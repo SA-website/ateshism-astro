@@ -51,7 +51,7 @@ cta:
   primaryLabel: "Explore Farah's Dossier"
   primaryHref: "/people/farah-kianzad/"
   secondaryLabel: "Read the Opening Extract"
-  secondaryHref: "/books/the-ashen-flame/extract/"
+  secondaryHref: "/books/leave-her-name-clean/extract/"
 ---
 
 > **Fiction and spoiler notice:** Sister-Bonds are invented for the Ateshi world. This page contains family circumstances introduced at the beginning of *The Ashen Flame*, but no later investigation spoilers.
@@ -101,7 +101,7 @@ The scene establishes the novel's moral method. Behnoosh is not lying about lovi
 
 Omid's most important act is refusing to give Farah a comforting falsehood. He tells her he does not yet know whether the arrangement takes nothing away, and that he would rather give her an honest answer than a nicer one.
 
-[Read the official Chapter One extract](/books/the-ashen-flame/extract/).
+[Read the official Chapter One extract](/books/leave-her-name-clean/extract/).
 
 ## Children and explanation
 

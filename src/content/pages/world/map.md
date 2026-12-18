@@ -66,7 +66,7 @@ The finished visual map will be added as a verified asset. This text version con
 |---|---|---|
 | Persia | Sovereign constitutional monarchy; Tehran is capital | Farah's country and childhood home |
 | Khorasan | Northeastern province of Persia | Farah's first posting and main investigation region |
-| Sogdiana | Central Asian Compact republic around Samarkand and Bukhara | Source of the Anousheh referral |
+| Sogdiana | Central Asian Compact republic around Samarkand and Bukhara | Setting of *Leave Her Name Clean* |
 | Bactria | Republic beyond the upper Oxus; includes Balkh and much northern plain | Shapes Afghanistan's alternate northern border |
 | Khwarazm | Republic along the lower Oxus | Part of the Central Asian Compact corridor |
 | Turkmenia | Republic south of Khwarazm | Links Persian and Central Asian routes |
@@ -131,7 +131,7 @@ The first story layer should include:
 - **Isfahan** — university and Ash formation context;
 - **Tus** — Khorasan's provincial capital and rail connection;
 - **Dargaz** — Farah's first Ash posting;
-- **Samarkand** — the Sogdian district from which the referral emerges;
+- **Samarkand** — the Sogdian city where the novel is set;
 - **Tabriz** — a city connected with Anousheh's early formation history.
 
 Location pins must not reveal S2 or S3 plot information in labels or previews.

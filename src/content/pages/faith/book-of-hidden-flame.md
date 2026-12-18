@@ -37,7 +37,7 @@ mentions:
 related: ["/faith/book-of-fire/", "/faith/consent/", "/faith/body/", "/faith/debates-scholarship/"]
 cta:
   primaryLabel: "Discover The Ashen Flame"
-  primaryHref: "/books/the-ashen-flame/"
+  primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Explore the consent doctrine"
   secondaryHref: "/faith/consent/"
 ---

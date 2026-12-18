@@ -1,8 +1,8 @@
 ---
 title: "People of the Ateshi World"
-seoTitle: "People of The Ashen Flame and the Ateshi World"
-description: "Meet the fictional people of The Ashen Flame, from investigator Farah Kianzad and Mother Anousheh to families, clergy and historical figures."
-summary: "Spoiler-controlled dossiers on the characters and historical figures who shape The Ashen Flame and the wider fictional Ateshi world."
+seoTitle: "People of Leave Her Name Clean and the Ateshi World"
+description: "Meet the fictional people of Leave Her Name Clean, from investigator Farah Kianzad and Mother Anousheh to families, clergy and historical figures."
+summary: "Spoiler-controlled dossiers on the characters and historical figures who shape Leave Her Name Clean and the wider fictional Ateshi world."
 permalink: "/people/"
 section: "people"
 pageType: "hub"
@@ -16,7 +16,7 @@ datePublished: "2026-09-02"
 dateModified: "2026-09-02"
 index: true
 follow: true
-primaryKeyword: "The Ashen Flame characters"
+primaryKeyword: "Leave Her Name Clean characters"
 secondaryKeywords:
   - "Farah Kianzad"
   - "Mother Anousheh"
@@ -38,17 +38,17 @@ about:
 mentions:
   - name: "Farah Kianzad"
     type: "Person"
-    description: "The fictional Ash Mother at the centre of The Ashen Flame."
+    description: "The fictional Ash Mother at the centre of Leave Her Name Clean."
     url: "/people/farah-kianzad/"
   - name: "Anousheh"
     type: "Person"
-    description: "The fictional Rose Mother investigated in The Ashen Flame."
+    description: "The fictional Rose Mother investigated in Leave Her Name Clean."
     url: "/people/anousheh/"
 related:
   - "/people/farah-kianzad/"
   - "/people/anousheh/"
   - "/faith/mehr-arahita/"
-  - "/books/the-ashen-flame/"
+  - "/books/leave-her-name-clean/"
 cta:
   primaryLabel: "Meet Farah Kianzad"
   primaryHref: "/people/farah-kianzad/"
@@ -60,23 +60,23 @@ cta:
 
 The people of the Ateshi world live inside institutions and relationships larger than themselves without becoming simple examples of them. A Rose Mother can provide extraordinary care and still exercise unequal power. An investigator can value evidence and remain shaped by childhood. A family can love one another while failing to name what one member carries.
 
-The first public dossiers focus on the two women at the centre of *The Ashen Flame*: **Farah Kianzad**, who conducts the investigation, and **Mother Anousheh**, whose work, relationships and reputation become its subject.
+The first public dossiers focus on the two women at the centre of *Leave Her Name Clean*: **Farah Kianzad**, who conducts the investigation, and **Mother Anousheh**, whose work, relationships and reputation become its subject.
 
 ## Farah Kianzad
 
 [Farah Kianzad](/people/farah-kianzad/) grows up in an outer neighbourhood of Tehran. At nine, she counts broken courtyard tiles while her family tries to describe a new Sister-Bond as though everyone must experience it in the same way.
 
-She becomes an Ash Mother: an investigator trained to separate fact, testimony, inference, assumption and unknown. Her first posting is Dargaz in northern Khorasan. In spring 2010, aged twenty-eight, she receives a referral concerning Anousheh.
+She becomes an Ash Mother: an investigator trained to separate fact, testimony, inference, assumption and unknown. Her first posting is Dargaz in northern Khorasan. In February 2023, aged forty-two, she is in Samarkand when a dead man is pulled from the canal with her own letter in his pocket.
 
 Farah's strength is not certainty. It is her unwillingness to let the number of pages in a file frighten her into believing they contain an answer.
 
 ## Mother Anousheh
 
-[Mother Anousheh](/people/anousheh/) is a senior Rose Mother in her fifties, prominent across Khorasan and Sogdiana. Supporters call her Keeper of the Eastern Hearth and carry her image into births, examinations, military departures and hospitals.
+[Mother Anousheh Vardani](/people/anousheh/) is the most loved woman in Sogdiana: the founder of the Vardani Foundation's children's fever wards and the High Council's nominee at the Renewal. Her portrait hangs on temple steps and in station kiosks.
 
-Her career includes genuine institutional achievement. She takes over a failing maternal clinic, secures staff and funding, and helps lower mortality. She remembers names, injuries, examinations and old jokes. Her attention makes people feel recognised.
+In forty days she is enthroned. After that, a Council Mother answers to the Council and to nobody else.
 
-The Ash referral concerns whether pastoral, professional and intimate roles overlapped without adequate disclosure. It does not begin from the assumption that good work was fraudulent or that multiple marriages were an offence.
+She has had five husbands, whom the magazines call five love stories.
 
 ## Mehr Arahita
 
@@ -96,21 +96,19 @@ Their household is not backstory that disappears when the investigation begins. 
 
 ## The Khorasan years
 
-**Homa Darvishi** is the Senior Ash Mother for the Dargaz district and Farah's superior. Her guidance is procedural and exact: write access before coercion; investigate the person in the file rather than the saint or blasphemy other people want the case to become.
+**Homa** is Farah's line manager in Dargaz. She rings before seven when something is wrong, and she never says goodbye on the phone.
 
-**Kaveh** meets Farah through work surrounding a water-rights dispute. Their Temporary Marriage teaches her that a loving relationship can be finite without becoming a failure.
-
-These characters place the Anousheh case inside lived Khorasan rather than allowing Farah to arrive as a neutral representative of Tehran.
+Farah is posted to Dargaz, a town in Persia's northeastern province of Khorasan. In Sogdiana she is a Tehrani, and in Samarkand that is rarely a compliment.
 
 ## Samarkand and the archive
 
-**Golnaz** is the Samarkand Temple archivist who anticipates the records Farah will need. She tells Farah openly that she likes Anousheh and will still help the inquiry because records are records.
+**Golnaz Mehrnia** is an archivist at the temple archive in Samarkand.
 
-Her candour complicates Farah's habit of treating every emotional response as a possible investigative method. Golnaz is neither a neutral database nor a convenient guide. She belongs to the community whose records are being opened.
+**Tahmineh Varjavand** is a Council Ash, sent from Tehran to review Farah's conduct. **Ladan** is the clerk at the Ash's two rooms on Mehr Street, and **Sergeant Ostovar** leads the wardens who found the dead man.
 
 ## Future dossiers
 
-Later pages will cover Golnaz, Omid, Behnoosh, Parvin, Homa, Kaveh, Roshan, Delkash and other figures whose roles can be described without fragmenting search intent or revealing the novel's outcome.
+Later pages will cover Golnaz, Omid, Behnoosh, Parvin, Homa, Roshan and other figures whose roles can be described without fragmenting search intent or revealing the novel's outcome.
 
 Historical biographies will be published only when names and chronology are secure. Detailed AI proposals are not sufficient canon.
 
@@ -120,5 +118,5 @@ Public identity cards contain S0 and S1 information: background, office and the 
 
 This section therefore favours omission over a cosmetic “click to reveal” box containing spoilers in the initial HTML.
 
-Begin with [Farah Kianzad](/people/farah-kianzad/) and [Mother Anousheh](/people/anousheh/), or return to [the official novel page](/books/the-ashen-flame/).
+Begin with [Farah Kianzad](/people/farah-kianzad/) and [Mother Anousheh](/people/anousheh/), or return to [the official novel page](/books/leave-her-name-clean/).
 

@@ -50,7 +50,7 @@ cta:
   primaryLabel: "Explore Wednesday Worship"
   primaryHref: "/practice/wednesday/"
   secondaryLabel: "Discover The Ashen Flame"
-  secondaryHref: "/books/the-ashen-flame/"
+  secondaryHref: "/books/leave-her-name-clean/"
 ---
 
 > **Fiction notice:** Ateshism and every practice described here belong to the fictional world of *The Ashen Flame*. They are not the customs of a real-world religion.

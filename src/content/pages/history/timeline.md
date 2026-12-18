@@ -56,7 +56,7 @@ cta:
 
 > **Fiction notice:** This chronology belongs to an invented alternate history. Approximate dates remain approximate where the publication master does not establish an exact year.
 
-The public Ateshi timeline spans roughly twelve centuries, from Mehr Arahita's ninth-century community to the beginning of Farah Kianzad's investigation in 2010.
+The public Ateshi timeline spans roughly twelve centuries, from Mehr Arahita's ninth-century community to the forty-day investigation in Samarkand in 2023.
 
 It is intentionally not exact at every point. A false year would look authoritative without becoming canon. The sequence below distinguishes fixed novel dates, securely ordered eras and events whose precise dating remains disputed.
 
@@ -73,10 +73,8 @@ It is intentionally not exact at every point. A false year would look authoritat
 | Roughly three centuries after Arahita | *Book of the Hidden Flame* becomes public | Established interval; authorship disputed |
 | Medieval centuries | Ateshi rule and conversion extend across a continental territory | Established broad history |
 | Modern period | Former imperial territories develop as states joined through the Compact | Established outcome; detailed formation chronology pending |
-| Spring 1991 | Nine-year-old Farah's family changes in Tehran | Fixed novel date |
-| Spring 1999 | Farah visits Mehr University in Isfahan | Fixed novel date |
-| c. 2004 | Farah begins her posting in Dargaz | Inferred from six years there by 2010 |
-| Spring 2010 | The Anousheh referral reaches Farah | Fixed novel date |
+| Spring 1991 | Nine-year-old Farah's family changes in Tehran | Childhood date from the first edition; not stated in the current text |
+| February 2023 | A dead man is found in the Samarkand canal and the forty-day countdown to the Renewal begins | Fixed novel date |
 
 ## Ninth century: Arahita and the first community
 
@@ -126,21 +124,11 @@ In spring 1991, nine-year-old Farah lives in an outer Tehran neighbourhood. The 
 
 The [Ateshi world in 1991](/history/1991/) page places this family story within the period's government, media, technology and social arguments.
 
-## 1999: university and the wider Compact
+## 2023: forty days in Samarkand
 
-Farah travels by electric express from Tehran to Isfahan to visit Mehr University. The journey brings the Compact into view through trade, professional recognition, multilingual travellers and ordinary complaints about shared standards.
+The story of *Leave Her Name Clean* begins in February 2023. Farah Kianzad, forty-two, is called to the Dargom canal in Samarkand, where a dead man is carrying a letter she wrote. The countdown to the Renewal, the spring festival at which Mother Anousheh Vardani takes her seat on the High Council, runs on every public screen in the city: forty days.
 
-She later enters Rose foundational formation before moving into the separate Ash track.
-
-## c. 2004: Dargaz
-
-Farah's first Ash posting takes her to Dargaz in northern Khorasan. The year is inferred: by spring 2010 she is in her sixth year there. Treating 2004 as exact would overstate the text, so the date remains approximate.
-
-## 2010: the Anousheh investigation begins
-
-In spring 2010, Farah is twenty-eight. A referral from the Samarkand district office concerns overlaps between Mother Anousheh's Temporary Marriages and institutional files involving counsel, housing and appointments.
-
-This is the novel's principal investigation period. Earlier versions of the website blueprint incorrectly labelled 1991 as that setting; the publication master establishes 2010.
+This is the novel's whole timeframe. Its chapters are headed with the days remaining.
 
 ## How this timeline will grow
 

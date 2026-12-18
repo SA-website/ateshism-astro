@@ -1,7 +1,7 @@
 ---
 title: "The Ash Archive"
 seoTitle: "The Ash Archive: Documents from the Ateshi World"
-description: "Explore fictional documents, photographs, maps, records and recovered histories from The Ashen Flame and the wider Ateshi world."
+description: "Explore fictional documents, photographs, maps, records and recovered histories from Leave Her Name Clean and the wider Ateshi world."
 summary: "The Ash Archive is the documentary collection within Ateshism.com, presenting clearly fictional primary sources with provenance, context and spoiler control."
 permalink: "/archive/"
 section: "archive"
@@ -18,7 +18,7 @@ index: true
 follow: true
 primaryKeyword: "Ash Archive Ateshi world"
 secondaryKeywords:
-  - "The Ashen Flame archive"
+  - "Leave Her Name Clean archive"
   - "Ateshi fictional documents"
   - "Ateshism photographs"
   - "Ateshi maps"
@@ -36,23 +36,23 @@ about:
     description: "The reader-facing collection of fictional Ateshi documents, images and records."
     url: "/archive/"
 mentions:
-  - name: "The Ashen Flame"
+  - name: "Leave Her Name Clean"
     type: "Book"
     description: "The novel whose fictional world supplies the archive's context."
-    url: "/books/the-ashen-flame/"
+    url: "/books/leave-her-name-clean/"
 related:
   - "/world/map/"
   - "/history/timeline/"
   - "/people/farah-kianzad/"
-  - "/books/the-ashen-flame/"
+  - "/books/leave-her-name-clean/"
 cta:
   primaryLabel: "View the World Map"
   primaryHref: "/world/map/"
   secondaryLabel: "Discover the Novel"
-  secondaryHref: "/books/the-ashen-flame/"
+  secondaryHref: "/books/leave-her-name-clean/"
 ---
 
-> **Fiction notice:** Every object in the Ash Archive is created for the fictional world of *The Ashen Flame*. No item should be represented as an authentic real-world historical document.
+> **Fiction notice:** Every object in the Ash Archive is created for the fictional world of *Leave Her Name Clean*. No item should be represented as an authentic real-world historical document.
 
 The **Ash Archive** is the documentary collection within Ateshism.com: maps, photographs, notices, letters, institutional records, transcripts and fragments that make the Ateshi world available through objects rather than encyclopedia articles alone.
 
@@ -122,7 +122,7 @@ Fictional provenance is part of the worldbuilding. The permanent fiction notice 
 
 The visual language is documentary rather than painterly. Images should look as though a camera in the relevant period could have made them: credible optics, available light, natural grain, correct vehicles, technology, clothing and signage.
 
-The archive spans more than one year. A 1991 photograph must be accurate to 1991; an image from the 2010 investigation must not be forced into the same material period. Neither should use fantasy glow, artificial skin texture or generic religious architecture.
+The archive spans more than one year. A 1991 photograph must be accurate to 1991; an image from the 2023 story must not be forced into the same material period. Neither should use fantasy glow, artificial skin texture or generic religious architecture.
 
 Portrait consistency matters. Farah, Anousheh, Golnaz and recurring characters cannot change face from one file to the next.
 
@@ -142,7 +142,7 @@ Until a secure implementation exists, high-spoiler objects remain outside the pu
 
 The newsletter promise is specific:
 
-> Receive newly released documents, photographs and histories from the fictional world of *The Ashen Flame*.
+> Receive newly released documents, photographs and histories from the fictional world of *Leave Her Name Clean*.
 
 Future releases might include a Temple notice, a recovered public interview, a map layer or a short history. Subscription should never be required to understand a core page, and no form should be connected until its provider, consent language and privacy policy are configured.
 

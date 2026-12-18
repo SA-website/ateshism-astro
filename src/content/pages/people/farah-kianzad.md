@@ -1,7 +1,7 @@
 ---
 title: "Farah Kianzad"
-seoTitle: "Farah Kianzad: Ash Mother in The Ashen Flame"
-description: "Meet Farah Kianzad, the fictional Ash Mother at the centre of The Ashen Flame, from her Tehran childhood to the 2010 Anousheh investigation."
+seoTitle: "Farah Kianzad: Ash Mother in Leave Her Name Clean"
+description: "Meet Farah Kianzad, the fictional Ash Mother at the centre of Leave Her Name Clean: a Tehran-born investigator with forty days to answer a death in Samarkand."
 summary: "Farah Kianzad is a Persian Ash investigator trained to question certainty, read institutional records and follow evidence through the faith that formed her."
 permalink: "/people/farah-kianzad/"
 section: "people"
@@ -13,15 +13,15 @@ canonStatus: ["C1"]
 fictional: true
 author: "Alexei Sassani"
 datePublished: "2026-09-02"
-dateModified: "2026-09-02"
+dateModified: "2026-12-18"
 index: true
 follow: true
 primaryKeyword: "Farah Kianzad"
 secondaryKeywords:
-  - "Farah Kianzad The Ashen Flame"
+  - "Farah Kianzad Leave Her Name Clean"
   - "Ash Mother Farah"
-  - "The Ashen Flame protagonist"
-  - "Alexei Sassani Farah"
+  - "Leave Her Name Clean protagonist"
+  - "Farah Kianzad Investigations"
   - "Anousheh investigator"
 searchIntent: "entity-definition"
 schemaType: "Article"
@@ -35,116 +35,84 @@ breadcrumbs:
 about:
   - name: "Farah Kianzad"
     type: "Person"
-    description: "The fictional Persian Ash Mother and protagonist of The Ashen Flame."
+    description: "The fictional Persian Ash Mother and protagonist of Leave Her Name Clean."
     url: "/people/farah-kianzad/"
 mentions:
-  - name: "The Ashen Flame"
+  - name: "Leave Her Name Clean"
     type: "Book"
-    description: "The novel in which Farah Kianzad conducts the Anousheh investigation."
-    url: "/books/the-ashen-flame/"
+    description: "The novel in which Farah Kianzad investigates a death in Samarkand and the woman about to become untouchable."
+    url: "/books/leave-her-name-clean/"
 related:
   - "/people/anousheh/"
   - "/institutions/ash-mothers/"
-  - "/books/the-ashen-flame/"
+  - "/books/leave-her-name-clean/"
   - "/society/sister-bonds/"
 cta:
-  primaryLabel: "Read The Ashen Flame"
-  primaryHref: "/books/the-ashen-flame/"
+  primaryLabel: "Read Leave Her Name Clean"
+  primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Meet Mother Anousheh"
   secondaryHref: "/people/anousheh/"
 ---
 
-> **Fiction and spoiler notice:** Farah Kianzad is a fictional character. This dossier contains her childhood, formation and the premise of her investigation, but no S2 or S3 outcomes.
+> **Fiction and spoiler notice:** Farah Kianzad is a fictional character. This dossier covers her background and the opening premise of *Leave Her Name Clean*, with no discoveries or outcomes from the story.
 
-Farah Kianzad is the central character of *The Ashen Flame*: a Persian Ash Mother whose professional discipline grows from a childhood spent noticing the difference between what adults say and what their lives reveal.
+Farah Kianzad is the central character of *Leave Her Name Clean*, Book One of the Farah Kianzad Investigations: a Persian Ash Mother whose habit of counting things grows from a childhood spent listening for the difference between what adults say and what their lives reveal.
 
-She is twenty-eight when the Anousheh referral reaches her in spring 2010. Her task is not to prove a saint guilty or innocent. It is to identify what the evidence can support before the entire Compact decides what it needs the case to mean.
+She is forty-two in February 2023, when a dead man is pulled from a Samarkand canal carrying a letter she wrote. She has forty days before the woman he wrote about becomes untouchable.
 
 ## Identity file
 
 | Field | Spoiler-safe record |
 |---|---|
 | Name | Farah Kianzad |
-| Birth | c. 1982; exact date not stated |
+| Age | Forty-two in the story |
 | Home city | Tehran, Persia |
-| Occupation | Ash Mother and institutional investigator |
-| First posting | Dargaz district, Khorasan |
-| Age at investigation | Twenty-eight in spring 2010 |
+| Occupation | Ash Mother and investigator |
+| Posting | Dargaz, Khorasan, Persia |
 | Parents | Behnoosh and Omid Kianzad |
-| Languages | Native/Common Persian; raised monolingual |
 | Affiliation | The Ash Order |
+| Setting of the story | Samarkand, Sogdiana, February 2023 |
 
-The approximate birth year is inferred from Farah being nine in spring 1991 and forty-eight in spring 2030. The site should not invent a birthday to make the arithmetic look more exact.
+## A Tehrani in Samarkand
 
-## Childhood in Tehran
+Farah is posted to Dargaz, a Khorasan town on the Persian side of the border, and sent to Samarkand to run an audit that every nominee for the High Council passes. She arrives with one suitcase, a Tehran accent and no gift for her hosts. In Sogdiana, a Tehrani is rarely a compliment. For most of a thousand years, Tehran has been sending people north to tell Samarkand what to do.
 
-Farah grows up in an outer neighbourhood of Tehran, where her family has lived for three generations. The courtyard fountain leaks. Almond blossom falls onto tiles she counts whenever uncertainty becomes unbearable.
+She also arrives with a rule every Ash Mother lives by: she may accept no gift worth more than a cup of tea. In Samarkand, refusing a second cup of tea can feel like a declaration of war.
 
-At nine, she overhears her parents arguing about her mother Behnoosh's [Sister-Bond](/society/sister-bonds/) with Parvin. Behnoosh sincerely believes the bond need not take anything from the family. Omid is angry and cannot yet say what the change means for him.
+## Counting
 
-Farah notices that a sentence can be sincere and still sound hollow because somebody needs it to be true. Omid later gives her the answer she remembers: he does not know yet; he is working on it; he would rather offer that than a nicer lie.
+Farah counts when she wants to scream. Lamp posts on a towpath, mooring rings in a canal wall, cameras, beds in a ward. Each chapter of the book opens with her private tally, which records what she has actually seen and keeps her from believing what she has not.
 
-The six broken tiles become an early image of her mind. Does a cracked tile count as one, or as its pieces? The answer changes with the category.
+The habit began in a courtyard in Tehran when she was nine. Her parents' voices came through the sitting-room wall, and she counted the courtyard's blue and white tiles: forty-one whole ones, and six broken ones by the fountain. She could not decide whether a broken tile counted as one or as pieces. She is still counting.
 
-## Formation and belief
+## Family
 
-Farah's religious education rewards her questions even when institutions find them uncomfortable. She asks why female embodiment carries special authority if men are embodied and not all women give birth. A teacher answers with several centuries of disagreement rather than one approved solution.
+Farah's father **Omid** repairs clocks. Her mother **Behnoosh** shares the house with **Parvin**, to whom she is bound by a [Sister-Bond](/society/sister-bonds/), a marriage between two women that the temple counts the same as any other.
 
-As a teenager, Farah sees a boy barred from the Rose entrance examination despite knowing the sacred books better than many applicants. The alternatives offered to him do not answer the vocation he names.
+At nine, Farah overhears the argument that follows. Her family's household is not backstory that disappears when the investigation begins. It is where she first learned that a sentence can be sincere and still need to be true.
 
-Farah is not defined by simple belief or unbelief. Scripture becomes part of the furniture of her mind. She can recite it without treating memorisation as proof. Her interest lies in whether a teaching does what the institution claims it does.
+## The Ash
 
-## Becoming an Ash Mother
+The Ash is the faith's own body of investigators, and it is not the police. Its officers are [Ash Mothers](/institutions/ash-mothers/), and it watches the Rose Mothers who run the temples, the wards and the burial registers. The Mothers taught Farah the Ash's rule when she was twenty: *Fire reveals. Smoke obscures. Ash records what remains.*
 
-Farah visits Mehr University in Isfahan in 1999 and considers theology, academia, jurisprudence and civil service. She enters foundational Rose formation before moving towards the separate Ash track.
-
-Ash training gives formal shape to her habits. Candidates must distinguish fact, testimony, inference, assumption and unknown. They are trained to build the strongest case against their own conclusion. One exercise gives recruits hundreds of pages designed to suggest a culprit; the correct answer remains insufficient evidence.
-
-Farah's preference for process is both strength and vulnerability. When emotion moves faster than analysis, she can increase the work until work appears to explain everything.
-
-## Dargaz and Khorasan
-
-Farah receives her first posting in Dargaz, a mountain town in northern Khorasan. She arrives newly ordained, with the latest institutional mark still tender beneath her sleeve.
-
-Her superior is Senior Ash Mother Homa Darvishi. Dargaz teaches Farah the daily scale of accountability: water disputes, placement patterns, welfare ledgers and the inconsistent exercise of discretion. Not every significant injustice arrives as a dramatic scandal.
-
-Farah also learns that Tehran is audible in her speech and procedure. Khorasan has its own languages, customs and suspicion of central promises. Living there does not make her automatically local.
-
-Her Temporary Marriage to Kaveh ends before the Anousheh case. It leaves her with an important knowledge: a finite relationship can be loving and complete without becoming a failure.
-
-## The Anousheh referral
-
-In spring 2010, a Sogdian compliance clerk identifies overlap between some of Mother Anousheh's former husbands and institutional records involving counsel, appointments or housing. Several conflict declarations are missing, incomplete or late.
-
-None proves an exchange. Eleven Temporary Marriages are not an offence. Farah frames the possibilities carefully: undeclared conflicts, possible misuse of pastoral authority, possible favour—or nothing more sinister than a woman repeatedly loving people within the world she already inhabits.
-
-Homa's instruction defines the case: investigate the woman in the file, not the saint, the blasphemy or the public argument waiting to form around her.
+On the inside of her left wrist, Farah wears a grey Ash band. It marks a woman she once decided, in a single morning, was not to be believed. She does not talk about it, and she rubs it with her thumb when she is troubled.
 
 ## Method and personality
 
-Farah is observant, procedural and resistant to easy certainty. She turns sentences over from every angle and can mistake this habit for a form of safety.
+Farah is observant, stubborn, procedural and funny in a dry way. She swears, often, in the faith's own idiom: *Flame rot it*, and more directly when she is angry. She turns sentences over from every angle. She does not accept a clean-looking file as proof of anything.
 
-Her work is strongest when she refuses both reverence and suspicion as evidence. It becomes harder when the people inside a case cease to be categories—when an archivist's candour, a former husband's grief or Anousheh's real achievement resists classification.
+She cannot leave a number alone, and since she was nine she has been trying to make the numbers come out even.
 
-She is not emotionally cold. She is a person who often converts feeling into analysis before deciding whether she is allowed to experience it.
+## People around her
 
-## Ash marks
-
-Farah receives her first Ash mark at ordination. Official geometry identifies the institution, while colour and composition can develop within its rules. Later marks record service, dates, cases and grief.
-
-The novel's 2030 frame shows the record extending far beyond her early sleeves, but the reasons for later marks belong to S3 material and are not described here.
-
-## Relationships
-
-- **Omid:** her father, a woodworker whose insistence on honest uncertainty shapes her.
-- **Behnoosh:** her mother, whose convictions and choices form part of Farah's earliest moral education.
-- **Parvin:** Behnoosh's Sister-Bond partner, whose genuine kindness prevents a simple family villain.
-- **Homa Darvishi:** Farah's senior in Dargaz and supervising investigator.
-- **Kaveh:** her former temporary husband and an important relationship during the Khorasan years.
-- **Golnaz:** the Samarkand archivist whose candour and command of records complicate Farah's work.
-- **Anousheh:** the senior Rose Mother at the centre of Farah's investigation.
+- **Homa:** Farah's line manager in Dargaz, who rings before seven when something is wrong.
+- **Mother Anousheh Vardani:** the Rose Mother at the centre of the story.
+- **Golnaz Mehrnia:** an archivist at the temple archive in Samarkand.
+- **Tahmineh Varjavand:** a Council Ash, sent from Tehran to review Farah's conduct.
+- **Ladan:** clerk at the Ash's two rooms on Mehr Street, Samarkand.
+- **Sergeant Ostovar:** of the Samarkand wardens.
+- **Roshan:** Farah's old instructor in Tehran.
 
 ## Continue reading
 
-[Meet Mother Anousheh](/people/anousheh/), explore the [Ash Mothers](/institutions/ash-mothers/) or [read the official opening extract](/books/the-ashen-flame/extract/).
-
+[Meet Mother Anousheh](/people/anousheh/), explore the [Ash Mothers](/institutions/ash-mothers/) or [read the official opening extract](/books/leave-her-name-clean/extract/).

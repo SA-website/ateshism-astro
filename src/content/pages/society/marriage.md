@@ -115,7 +115,7 @@ Marriage records preserve signatures and declarations. They cannot establish tha
 
 The problem becomes acute when a Rose Mother proposes a relationship to somebody she has counselled, housed, recommended or spiritually guided. Refusal may be legal while feeling personally, professionally or religiously costly. A conflict declaration does not solve the relationship, but its absence can conceal the roles operating around it.
 
-This is the premise of the Anousheh inquiry in *The Ashen Flame*. Eleven Temporary Marriages are neither illegal nor the allegation. The investigation concerns overlap between intimacy and institutional influence.
+Marriage runs through the public life of Mother Anousheh Vardani in *Leave Her Name Clean*: five husbands, which the magazines call five love stories. Under Ateshi law, there is nothing unusual in that.
 
 ## Ceremony and registration
 

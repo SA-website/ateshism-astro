@@ -49,7 +49,7 @@ cta:
   primaryLabel: "Start Exploring"
   primaryHref: "/start/"
   secondaryLabel: "Discover the Novel"
-  secondaryHref: "/books/the-ashen-flame/"
+  secondaryHref: "/books/leave-her-name-clean/"
 ---
 
 > **Fiction notice:** These terms belong to the invented Ateshi world of *The Ashen Flame*. Definitions avoid major plot spoilers.
@@ -60,7 +60,7 @@ This glossary provides the canonical public meaning of recurring Ateshi terms. A
 
 ### Anousheh
 
-A senior Rose Mother and one of the most revered religious figures of her generation. Her institutional relationships become the subject of Farah Kianzad's investigation. [Read the spoiler-safe dossier.](/people/anousheh/)
+Anousheh Vardani, a Rose Mother who founded the children's fever wards of the Vardani Foundation and is the High Council's nominee at the Renewal. She is the most loved woman in Sogdiana. [Read the spoiler-safe dossier.](/people/anousheh/)
 
 ### Ateshi
 
@@ -138,7 +138,7 @@ The central Ateshi sign of divine presence, illumination and transformation. A p
 
 ### Farah Kianzad
 
-The Ash Mother and central character of *The Ashen Flame*. She is twenty-eight when the Anousheh referral reaches her in spring 2010. [Read Farah's dossier.](/people/farah-kianzad/)
+The Ash Mother and central character of *Leave Her Name Clean*. She is forty-two in February 2023, when a dead man is found in a Samarkand canal carrying a letter she wrote. [Read Farah's dossier.](/people/farah-kianzad/)
 
 ### [First Burning](/faith/first-burning/)
 
@@ -228,7 +228,7 @@ A sacred and civilly recognised relationship between women, sometimes existing w
 
 ### Sogdiana
 
-A Central Asian Compact republic centred around Samarkand and Bukhara. A Sogdian district referral begins the Anousheh investigation.
+A Central Asian Compact republic centred around Samarkand and Bukhara. The story of *Leave Her Name Clean* takes place in Samarkand.
 
 ## T
 

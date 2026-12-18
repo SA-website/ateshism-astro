@@ -9,7 +9,7 @@ export const PRIMARY_NAV = [
   { label: 'People', href: '/people/' },
   { label: 'Archive', href: '/archive/' },
   { label: 'Books', href: '/books/' },
-  { label: 'Buy', href: '/books/the-ashen-flame/buy/' },
+  { label: 'Buy', href: '/books/leave-her-name-clean/buy/' },
   { label: 'Blog', href: '/blog/' },
 ] as const;
 
@@ -61,8 +61,8 @@ export const FOOTER_SECTIONS = [
     links: [
       { label: 'Farah Kianzad', href: '/people/farah-kianzad/' },
       { label: 'Mother Anousheh', href: '/people/anousheh/' },
-      { label: 'The Ashen Flame', href: '/books/the-ashen-flame/' },
-      { label: 'Read an Extract', href: '/books/the-ashen-flame/extract/' },
+      { label: 'Leave Her Name Clean', href: '/books/leave-her-name-clean/' },
+      { label: 'Read an Extract', href: '/books/leave-her-name-clean/extract/' },
       { label: 'Blog', href: '/blog/' },
       { label: 'Best Alternate-History Books', href: '/blog/best-alternate-history-books/' },
       { label: 'How to Build a Fictional Religion', href: '/blog/how-to-build-fictional-religion/' },

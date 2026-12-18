@@ -32,11 +32,11 @@ about:
 related:
   - "/blog/alternate-history-books/"
   - "/blog/how-to-build-fictional-religion/"
-  - "/books/the-ashen-flame/"
+  - "/books/leave-her-name-clean/"
   - "/faith/what-is-ateshism/"
 cta:
-  primaryLabel: "Discover The Ashen Flame"
-  primaryHref: "/books/the-ashen-flame/"
+  primaryLabel: "Discover Leave Her Name Clean"
+  primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Read the alternate-history genre guide"
   secondaryHref: "/blog/alternate-history-books/"
 ---
@@ -54,7 +54,7 @@ Four qualities, in order of how much they matter to me:
 3. **It resists nostalgia for the world that didn't happen.** The best alternate history doesn't quietly imply our actual history was inevitable or obviously better — it takes its own world seriously on its own terms.
 4. **It's still genuinely readable now.** A few landmark titles are more historically important to the genre than fun to read today; I've mostly left those off.
 
-I checked this list in September 2026, against current print or ebook availability. I'm the author of *The Ashen Flame*, an alternate-history novel about a version of Persia whose ancient faith reshaped the world — it's included below, with that conflict of interest stated up front, not hidden behind a fake "objective" ranking.
+I checked this list in September 2026, against current print or ebook availability. I'm the author of *Leave Her Name Clean*, an alternate-history mystery set in a version of Persia and Central Asia whose ancient faith reshaped the world — it's included below, with that conflict of interest stated up front, not hidden behind a fake "objective" ranking.
 
 ## The list
 
@@ -90,9 +90,9 @@ The lightest book on this list, and deliberately so: the Napoleonic Wars, fought
 
 A meteor strike accelerates the space race in the 1950s, and a woman mathematician fights to be taken seriously as an astronaut candidate. Kowal is unusually good on the specific, grinding texture of institutional sexism, which makes the book's alternate history feel less like a costume change and more like a real counterfactual about how fast progress could actually move.
 
-### *The Ashen Flame* — Alexei Sassani (2026)
+### *Leave Her Name Clean* — Alexei Sassani (2026)
 
-I'm including my own novel here, and saying so plainly rather than pretending it earned an "independent" spot on this list. *The Ashen Flame* imagines a version of Persia where a founding religious revelation, Ateshism, reshapes twelve centuries of history into a different kind of empire — one built on defense-in-depth and doctrinal argument rather than conquest for its own sake. If you finished this list wanting a alternate history built from theology and institutions rather than battlefields, [see what the book is about](/books/the-ashen-flame/).
+I'm including my own novel here, and saying so plainly rather than pretending it earned an "independent" spot on this list. *Leave Her Name Clean* (first published as *The Ashen Flame*) is a mystery set in a world that imagines a version of Persia where a founding religious revelation, Ateshism, reshapes twelve centuries of history into a different kind of empire — one built on defense-in-depth and doctrinal argument rather than conquest for its own sake. If you finished this list wanting a alternate history built from theology and institutions rather than battlefields, [see what the book is about](/books/leave-her-name-clean/).
 
 ## Where to go from here
 
