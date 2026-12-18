@@ -44,7 +44,7 @@ mentions:
     url: "/faith/mehr-arahita/"
 related:
   - "/history/"
-  - "/history/1991/"
+  - "/history/childhood/"
   - "/world/compact/"
   - "/faith/book-of-hidden-flame/"
 cta:
@@ -73,7 +73,7 @@ It is intentionally not exact at every point. A false year would look authoritat
 | Roughly three centuries after Arahita | *Book of the Hidden Flame* becomes public | Established interval; authorship disputed |
 | Medieval centuries | Ateshi rule and conversion extend across a continental territory | Established broad history |
 | Modern period | Former imperial territories develop as states joined through the Compact | Established outcome; detailed formation chronology pending |
-| Spring 1991 | Nine-year-old Farah's family changes in Tehran | Year inferred; the novel says only "thirty-three years ago" |
+| A spring, thirty-three years before the story | Nine-year-old Farah's family changes in Tehran | The novel says only "thirty-three years ago" |
 | February 2023 | A dead man is found in the Samarkand canal and the forty-day countdown to the Renewal begins | Fixed novel date |
 
 ## Ninth century: Arahita and the first community
@@ -118,11 +118,11 @@ By the modern era, Ateshi-majority territories exist as distinct states joined t
 
 The final chronology of the Compact's treaties, crises and constitutional stages remains under canon review. This page therefore records its modern function without inventing a founding year.
 
-## 1991: Farah's first recorded year
+## Farah's childhood: her first recorded year
 
 In a Tehran spring about thirty-three years before the novel, nine-year-old Farah lives in an outer neighbourhood with a courtyard of blue and white tiles. Her mother Behnoosh enters a Sister-Bond with Parvin, changing the household and giving Farah her first sustained encounter with the difference between formal legitimacy and emotional consequence.
 
-The [Ateshi world in 1991](/history/1991/) page places this family story within the period's government, media, technology and social arguments.
+The [Ateshi world of Farah's childhood](/history/childhood/) page places this family story within the period's government, media, technology and social arguments.
 
 ## 2023: forty days in Samarkand
 

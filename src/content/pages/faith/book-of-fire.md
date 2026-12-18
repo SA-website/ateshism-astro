@@ -107,7 +107,7 @@ That difference matters. Traditionalists read continuity. Critics ask why the sa
 
 ## Language, translation and commentary
 
-Scriptural Persian is older and denser than everyday speech in 1991. Students learn vocabulary and cadence that can feel familiar through repetition long before every line is understood. Some teachers defend that difficulty: a word requiring effort cannot be skimmed without the reader noticing the act of inattention.
+Scriptural Persian is older and denser than everyday speech in Farah's childhood. Students learn vocabulary and cadence that can feel familiar through repetition long before every line is understood. Some teachers defend that difficulty: a word requiring effort cannot be skimmed without the reader noticing the act of inattention.
 
 Translation introduces further choices. Terms such as presence, manifestation, refusal and blessing carry legal and theological histories no single English equivalent can reproduce. Website quotations should therefore be labelled as translations from the fictional source tradition rather than presented as the only possible wording.
 

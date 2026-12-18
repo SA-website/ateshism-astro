@@ -145,7 +145,7 @@ No answer becomes sacred merely because it uses religious vocabulary. A public s
 
 The fifth question is not an administrative conclusion added after the important theology. It is the condition that keeps the first four from becoming justifications for power.
 
-## Doctrine and life in 1991
+## Doctrine and life in Farah's childhood
 
 Most Ateshis do not spend breakfast reciting a five-part theological system. The pillars appear indirectly in household sayings, Wednesday cleaning, temple instruction, marriage forms, public welfare, arguments about dress and the ordinary expectation that care should become practical.
 

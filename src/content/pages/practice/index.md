@@ -59,7 +59,7 @@ Ateshi practice is built around a demanding question: if the Divine is present w
 
 The answer is rarely withdrawal from the world. Ateshi worship returns believers to bodies, households, streets and institutions. Prayer may take place beside a flame, but so may cleaning a public threshold, listening without interruption, feeding a stranger or accepting another person's refusal. The religion's rituals are intended to make its [Five Pillars](/faith/five-pillars/) visible in repeated action.
 
-Practice varies across the Ateshi world. Region, family, class, profession and degree of belief all matter. A formal urban temple in 1991 does not sound or move like a village gathering, and neither represents every Ateshi. The pages in this section describe widely recognised forms, not a single compulsory script.
+Practice varies across the Ateshi world. Region, family, class, profession and degree of belief all matter. A formal urban temple in Farah's childhood does not sound or move like a village gathering, and neither represents every Ateshi. The pages in this section describe widely recognised forms, not a single compulsory script.
 
 ## The rhythm of Wednesday
 

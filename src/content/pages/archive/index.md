@@ -122,7 +122,7 @@ Fictional provenance is part of the worldbuilding. The permanent fiction notice 
 
 The visual language is documentary rather than painterly. Images should look as though a camera in the relevant period could have made them: credible optics, available light, natural grain, correct vehicles, technology, clothing and signage.
 
-The archive spans more than one year. A 1991 photograph must be accurate to 1991; an image from the 2023 story must not be forced into the same material period. Neither should use fantasy glow, artificial skin texture or generic religious architecture.
+The archive spans more than one year. A photograph of Farah's childhood must be accurate to that period; an image from the 2023 story must not be forced into the same material period. Neither should use fantasy glow, artificial skin texture or generic religious architecture.
 
 Portrait consistency matters. Farah, Anousheh, Golnaz and recurring characters cannot change face from one file to the next.
 

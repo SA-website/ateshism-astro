@@ -106,7 +106,7 @@ That gap is not accidental. Councils have repeatedly decided what ordinary worsh
 
 Defenders call this responsible teaching. Critics call it nine centuries of institutional gatekeeping.
 
-By 1991, access, commentary and publication are active points of debate. A text cannot function as the basis of public law and religious authority while remaining indefinitely protected from ordinary scrutiny.
+In Farah's childhood, access, commentary and publication are active points of debate. A text cannot function as the basis of public law and religious authority while remaining indefinitely protected from ordinary scrutiny.
 
 ## The authenticity dispute
 
@@ -126,7 +126,7 @@ Later religious authorities composed or assembled the work and attributed it to 
 
 Evidence exists for argument, not finality. The unresolved status is part of the tradition’s intellectual life, not a puzzle the website should quietly solve.
 
-## Why the dispute matters in 1991
+## Why the dispute matters in Farah's childhood
 
 The book supports doctrines used in marriage, sexual ethics, pastoral practice, gender authority and Ash investigations. Its authorship therefore affects real institutions and real power inside the fictional world.
 

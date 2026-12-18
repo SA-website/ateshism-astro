@@ -46,7 +46,7 @@ export const FOOTER_SECTIONS = [
   {
     heading: 'History, Society & World',
     links: [
-      { label: 'The Ateshi World in 1991', href: '/history/1991/' },
+      { label: 'The Ateshi World of Farah's Childhood', href: '/history/childhood/' },
       { label: 'Timeline of Ateshi History', href: '/history/timeline/' },
       { label: 'Family Life', href: '/society/family/' },
       { label: 'Marriage, Household and Partnership', href: '/society/marriage/' },

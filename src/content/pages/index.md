@@ -97,7 +97,7 @@ The Ateshi world is not one nation. [The Compact](/world/compact/) links Ateshi-
 - [Persia](/world/persia/) is one of its principal states and the country of Farah's birth.
 - Khorasan is Persia's northeastern highland province and the setting of Farah's first posting.
 - Sogdiana is where the story takes place: Samarkand, its canal and its temple archive.
-- [The Ateshi world in 1991](/history/1991/) shows the childhood landscape from which Farah's ideas about family and truth emerge.
+- [The Ateshi world of Farah's childhood](/history/childhood/) shows the childhood landscape from which Farah's ideas about family and truth emerge.
 - [The map](/world/map/) provides the geographical frame without pretending political borders explain every identity within them.
 
 ## A faith that argues with itself

@@ -48,7 +48,7 @@ related:
   - "/world/"
   - "/world/map/"
   - "/world/compact/"
-  - "/history/1991/"
+  - "/history/childhood/"
 cta:
   primaryLabel: "View the World Map"
   primaryHref: "/world/map/"

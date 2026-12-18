@@ -42,14 +42,14 @@ mentions:
     url: "/faith/mehr-arahita/"
 related:
   - "/history/timeline/"
-  - "/history/1991/"
+  - "/history/childhood/"
   - "/world/compact/"
   - "/faith/mehr-arahita/"
 cta:
   primaryLabel: "Explore the Timeline"
   primaryHref: "/history/timeline/"
-  secondaryLabel: "Visit the World in 1991"
-  secondaryHref: "/history/1991/"
+  secondaryLabel: "Visit Farah's Childhood World"
+  secondaryHref: "/history/childhood/"
 ---
 
 > **Fiction notice:** This is an alternate, invented history created for *Leave Her Name Clean*. It uses real place names but does not describe real Persian, Central Asian, Russian or European history.
@@ -116,5 +116,5 @@ Farah learns history twice. Children's formation gives her grieving Arahita, ope
 
 The novel does not ask her to discard the first story. It asks her to place it beside the second without using beauty as an eraser.
 
-Continue with the [complete Ateshi timeline](/history/timeline/) or enter [the world in 1991](/history/1991/), when nine-year-old Farah begins noticing how public ideals enter a private household.
+Continue with the [complete Ateshi timeline](/history/timeline/) or enter [the world of Farah's childhood](/history/childhood/), when nine-year-old Farah begins noticing how public ideals enter a private household.
 

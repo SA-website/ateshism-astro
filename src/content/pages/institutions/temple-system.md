@@ -123,7 +123,7 @@ The Temple is not Parliament, and its councils are not civil courts. Yet an inst
 
 Governments may contract Temple services while trying to regulate them. Politicians may court Rose approval. Temple leaders may frame a policy dispute as a moral obligation. Secular and minority citizens may depend upon a system whose theology they do not share.
 
-The resulting boundary is negotiated rather than clean. Ateshi constitutional and civic traditions attempt to preserve civil authority while recognising the Temple's historical role. The argument in 1991 is not whether the Temple has influence, but how that influence can be made answerable.
+The resulting boundary is negotiated rather than clean. Ateshi constitutional and civic traditions attempt to preserve civil authority while recognising the Temple's historical role. The argument in Farah's childhood is not whether the Temple has influence, but how that influence can be made answerable.
 
 ## The Temple's central contradiction
 
