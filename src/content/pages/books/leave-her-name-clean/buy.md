@@ -59,7 +59,10 @@ cta:
     <strong>Buy from Amazon UK</strong>
     <span>Kindle ebook and paperback.</span>
   </div>
-  <a class="buy-cta-button" href="https://www.amazon.co.uk/dp/B0HKKFR7K9">Buy on Amazon UK</a>
+  <div class="buy-cta-buttons">
+    <a class="buy-cta-button" href="https://www.amazon.co.uk/dp/B0HWRSPQR8">Kindle ebook</a>
+    <a class="buy-cta-button" href="https://www.amazon.co.uk/dp/B0HWSXJQ54">Paperback</a>
+  </div>
 </div>
 
 *Forty days until nobody can touch her.*
@@ -75,7 +78,10 @@ This is a complete rewrite of the novel first published as *The Ashen Flame*.
     <strong>Leave Her Name Clean</strong>
     <span>Amazon UK · Alexei Sassani</span>
   </div>
-  <a class="buy-cta-button" href="https://www.amazon.co.uk/dp/B0HKKFR7K9">Buy on Amazon UK</a>
+  <div class="buy-cta-buttons">
+    <a class="buy-cta-button" href="https://www.amazon.co.uk/dp/B0HWRSPQR8">Kindle ebook</a>
+    <a class="buy-cta-button" href="https://www.amazon.co.uk/dp/B0HWSXJQ54">Paperback</a>
+  </div>
 </div>
 
 Want the full premise and the world behind the book first? [Read the complete book page](/books/leave-her-name-clean/), or [read an extract from Chapter One](/books/leave-her-name-clean/extract/).

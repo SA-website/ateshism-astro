@@ -104,7 +104,7 @@ When another book is confirmed, it will receive its own permanent page while peo
 
 ## About publication details
 
-The Amazon UK link on the book page is the only retail link published. ISBNs, prices and further formats will appear only when verified and visible, and they will not be invented for structured data.
+The Amazon UK Kindle and paperback links on the book page are the only retail links published. ISBNs, prices and further formats will appear only when verified and visible, and they will not be invented for structured data.
 
 Begin with [*Leave Her Name Clean*](/books/leave-her-name-clean/) or enter the [fictional Ateshi world](/start/).
 

@@ -237,4 +237,4 @@ Farah looked at the reeds. Then at the bakery rail, fifty metres off across blac
 
 Not unless you already knew where he was.
 
-*Want to keep reading? [See the book page](/books/leave-her-name-clean/) or [buy on Amazon UK](https://www.amazon.co.uk/dp/B0HKKFR7K9).*
+*Want to keep reading? [See the book page](/books/leave-her-name-clean/) or [buy the Kindle ebook](https://www.amazon.co.uk/dp/B0HWRSPQR8) or [paperback](https://www.amazon.co.uk/dp/B0HWSXJQ54).*

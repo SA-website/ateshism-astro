@@ -238,6 +238,12 @@ th {
   font-size: 0.9rem;
 }
 
+.buy-cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
 .buy-cta-button {
   display: inline-block;
   flex: 0 0 auto;

@@ -72,7 +72,10 @@ It is a complete rewrite of the novel first published as *The Ashen Flame*.
   <div class="buy-cta-text">
     <span>Leave Her Name Clean, Book One of the Farah Kianzad Investigations.</span>
   </div>
-  <a class="buy-cta-button" href="https://www.amazon.co.uk/dp/B0HKKFR7K9">Buy on Amazon UK</a>
+  <div class="buy-cta-buttons">
+    <a class="buy-cta-button" href="https://www.amazon.co.uk/dp/B0HWRSPQR8">Kindle ebook</a>
+    <a class="buy-cta-button" href="https://www.amazon.co.uk/dp/B0HWSXJQ54">Paperback</a>
+  </div>
 </div>
 
 ## The story
@@ -131,6 +134,6 @@ The novel contains strong language, violence, bereavement and the illness and de
 
 ## Publication
 
-*Leave Her Name Clean* is by Alexei Sassani, copyright 2026. It is available from [Amazon UK](https://www.amazon.co.uk/dp/B0HKKFR7K9). It was first published as *The Ashen Flame*; this edition replaces that text with a complete rewrite and a new title.
+*Leave Her Name Clean* is by Alexei Sassani, copyright 2026. It is available on Amazon UK as a [Kindle ebook](https://www.amazon.co.uk/dp/B0HWRSPQR8) and a [paperback](https://www.amazon.co.uk/dp/B0HWSXJQ54). It was first published as *The Ashen Flame*; this edition replaces that text with a complete rewrite and a new title.
 
-[Read an extract from Chapter One](/books/leave-her-name-clean/extract/), [buy on Amazon UK](https://www.amazon.co.uk/dp/B0HKKFR7K9), or [enter the Ateshi world](/start/).
+[Read an extract from Chapter One](/books/leave-her-name-clean/extract/), [buy the Kindle ebook](https://www.amazon.co.uk/dp/B0HWRSPQR8) or [paperback](https://www.amazon.co.uk/dp/B0HWSXJQ54), or [enter the Ateshi world](/start/).
