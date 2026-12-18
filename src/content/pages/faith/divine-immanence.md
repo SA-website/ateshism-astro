@@ -72,7 +72,7 @@ related:
   - "/faith/debates-scholarship/"
   - "/practice/unbound-chest/"
 cta:
-  primaryLabel: "Discover The Ashen Flame"
+  primaryLabel: "Discover Leave Her Name Clean"
   primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Explore the Five Pillars"
   secondaryHref: "/faith/five-pillars/"
@@ -80,7 +80,7 @@ cta:
 
 *By Alexei Sassani*
 
-> **Fiction notice:** Ateshism is the fictional religion of *The Ashen Flame*. This article develops its strongest in-world theological case. Its formal arguments are reasoned commentary, not newly discovered scripture or scientific proof of a real religion.
+> **Fiction notice:** Ateshism is the fictional religion of *Leave Her Name Clean*. This article develops its strongest in-world theological case. Its formal arguments are reasoned commentary, not newly discovered scripture or scientific proof of a real religion.
 
 **Divine Immanence** is the first pillar of Ateshism: the belief that the Eternal Flame is present within existence itself, rather than confined to a distant realm or supplied to an otherwise godless world by a priesthood. Matter is not outside the sacred. A person does not acquire divine presence by entering a temple, being ordained, receiving approval or learning the correct words.
 
@@ -126,14 +126,6 @@ Recognition may begin at a particular moment. What is recognised need not have b
 The [*Book of Fire*](/faith/book-of-fire/) contains the first four pillars in something close to their later shape. Their systematic names post-date Arahita. The [*Book of the Hidden Flame*](/faith/book-of-hidden-flame/) gives the fifth its fuller public formulation roughly three centuries later; its attribution remains disputed.
 
 The argument below does not invent an early verse to settle that history. It develops established doctrinal commitments and identifies where further assumptions enter. When consent or institutional safeguards appear, they belong to the integrated later system; they are not evidence that the founder delivered this entire argument word for word.
-
-### An ordinary Tuesday
-
-Mother Golpar's explanation in the novel gives immanence its practical scale: the Flame is present in the person, the neighbour, the floor and the ordinary day. When Farah asks why anyone needs a temple, Golpar answers:
-
-> “It’s not that the Flame needs the temple. It’s that we need somewhere to practise remembering, together, so the forgetting doesn’t win so often.”
-
-This is a character's teaching in *The Ashen Flame*, not a quotation attributed to Arahita. Its significance is exact: the institution meets a human need for attention; it does not meet a divine need for accommodation.
 
 ## What the doctrine's words mean
 
@@ -389,7 +381,7 @@ The inference from shared being to shared permission is invalid. It requires an 
 
 But this establishes the possibility of symbolic priority, not its necessary or eternal truth. It certainly does not establish that every woman has greater wisdom, that men cannot care, or that a preferred symbol determines who can investigate, teach or govern.
 
-The publication canon preserves this dispute, including the critic Daryush Vardan's challenge to explanations that merely replace quantity with an unexplained word such as *mode*.
+The publication canon preserves this dispute, including challenges to explanations that merely replace quantity with an unexplained word such as *mode*.
 
 **What survives:** a traditional symbolic interpretation. An exclusive allocation of divine presence fails; claims about religious office require further justification and remain contested.
 
@@ -584,9 +576,9 @@ No. The doctrine offers a metaphysical interpretation. It does not replace inves
 
 Yes. A defence can state its assumptions, offer reasons, answer particular objections and acknowledge what remains unresolved. Confidence in a position need not become a false claim that no rational alternative exists.
 
-## Divine Immanence in *The Ashen Flame*
+## Divine Immanence in *Leave Her Name Clean*
 
-The novel introduces the doctrine through an ordinary question about why temples exist, then makes its implications increasingly difficult. Farah encounters a faith that describes the Divine as universal while its institutions make distinctions of sex, status, office and credibility.
+The novel meets the doctrine in daily gestures: temples that feed the morning flame, saints who are asked to pray alongside the living, and a Mother whose portrait people carry in their sleeves. Farah encounters a faith that describes the Divine as universal while its institutions make distinctions of sex, status, office and credibility.
 
 Theological instruction does not simply remove those tensions. It gives her language for asking where an interpretation ends and an unsupported claim on another person begins.
 
@@ -604,7 +596,7 @@ The doctrine does not need every criticism to fail in order to mean something. I
 
 Its most demanding consequence can be stated without cosmic spectacle: if the Flame is already present, no one becomes negligible because the powerful find them inconvenient. Recognition begins where that sentence becomes costly to obey.
 
-Continue with [the Five Pillars](/faith/five-pillars/), [Sacred Embodiment](/faith/body/), [Consent as Cosmic Principle](/faith/consent/) or [*The Ashen Flame*](/books/leave-her-name-clean/).
+Continue with [the Five Pillars](/faith/five-pillars/), [Sacred Embodiment](/faith/body/), [Consent as Cosmic Principle](/faith/consent/) or [*Leave Her Name Clean*](/books/leave-her-name-clean/).
 
 ## Real-world philosophical context
 

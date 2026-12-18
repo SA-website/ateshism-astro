@@ -76,7 +76,7 @@ related:
   - "/practice/unbound-chest/"
   - "/faith/debates-scholarship/"
 cta:
-  primaryLabel: "Discover The Ashen Flame"
+  primaryLabel: "Discover Leave Her Name Clean"
   primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Read Presence as Purification"
   secondaryHref: "/faith/presence/"
@@ -84,13 +84,13 @@ cta:
 
 *By Alexei Sassani*
 
-> **Fiction notice:** Ateshism is the fictional religion of *The Ashen Flame*. This article presents its strongest in-world theology while separating publication canon from later interpretation. It does not recommend real-world pastoral, therapeutic, investigative or medical practice.
+> **Fiction notice:** Ateshism is the fictional religion of *Leave Her Name Clean*. This article presents its strongest in-world theology while separating publication canon from later interpretation. It does not recommend real-world pastoral, therapeutic, investigative or medical practice.
 
 **Sacred Witnessing** is the Ateshi discipline of attending to another embodied person without replacing her testimony, claiming possession of her meaning or turning what becomes visible into a right of access. It is [Presence as Purification](/faith/presence/) made relational: not merely *I will see clearly*, but *I will let what I see remain answerable to the person whose life it is*.
 
 The discipline begins from a radical claim about attention. To witness another person is never simply to receive neutral information. The witness selects, interprets, remembers and responds. She may reduce a person to a body, a category, a wound, a desire, a role or a useful story. Sacred Witnessing therefore asks the observer to become responsible not only for whether she looked, but for **what her looking did**.
 
-Its canonical closing formula appears in a specialised body-centred devotion preserved in *The Ashen Flame*. After a permitted sequence of attention, the observer says:
+Its canonical closing formula appears in a specialised body-centred devotion within the Litany of the Living Temple. After a permitted sequence of attention, the observer says:
 
 > **“I have witnessed and acquired nothing.”**
 
@@ -125,7 +125,7 @@ The governing claim is:
 
 ### A relational development of the pillars
 
-*The Ashen Flame* names five formal pillars: [Divine Immanence](/faith/divine-immanence/), [Sacred Embodiment](/faith/body/), Presence as Purification, the [Hierarchy of Love](/faith/hierarchy-of-love/) and [Consent as Cosmic Principle](/faith/consent/). Sacred Witnessing is not named as a sixth pillar. It is a developed discipline through which several pillars meet in practice.
+*Leave Her Name Clean* names five formal pillars: [Divine Immanence](/faith/divine-immanence/), [Sacred Embodiment](/faith/body/), Presence as Purification, the [Hierarchy of Love](/faith/hierarchy-of-love/) and [Consent as Cosmic Principle](/faith/consent/). Sacred Witnessing is not named as a sixth pillar. It is a developed discipline through which several pillars meet in practice.
 
 From immanence it receives the claim that the sacred is not elsewhere. From embodiment it receives the conviction that bodies, voices, grief and material consequence can disclose rather than obstruct meaning. From presence it receives disciplined attention. From love it receives obligation toward the person encountered. From consent it receives its limit: no sacred intention can manufacture permission.
 
@@ -372,7 +372,7 @@ Formal testimony is not pastoral care. A listener cannot promise unconditional c
 
 ### The Common Reflection — specialised, disputed devotional practice
 
-This body-centred form receives visibility in *The Ashen Flame* but is neither required for salvation nor a licence for clergy to seek access. It may involve a consenting adult woman clothed or unclothed. Permission must remain specific and renewable; a covered part is fully sacred.
+This body-centred form receives visibility in *Leave Her Name Clean* but is neither required for salvation nor a licence for clergy to seek access. It may involve a consenting adult woman clothed or unclothed. Permission must remain specific and renewable; a covered part is fully sacred.
 
 Traditional defenders argue that its order disciplines appetite and honours the whole person. Critics answer that an ordered inventory still turns a person into parts and gives the observer a religiously elevated gaze. Both positions belong on the page. The closing disclaimer is necessary, but it cannot rescue a participation shaped by pressure.
 
@@ -677,11 +677,11 @@ Ash Mothers preserve testimony, distinguish quotation from inference and examine
 
 Sacred attention can be performed or weaponised by a manipulator, while formally consenting participants may adapt to hidden pressure. The practice cannot certify its own purity.
 
-## Sacred Witnessing in *The Ashen Flame*
+## Sacred Witnessing in *Leave Her Name Clean*
 
 The novel places witnessing at the centre of Farah Kianzad's work even when the formal term is not repeated. Farah must receive testimony about Anousheh without converting each witness into evidence for a conclusion already desired. She must distinguish memory from record, experience from inference and reverence from credibility.
 
-The Common Reflection gives the doctrine its sharpest canonical sentence: “I have witnessed and acquired nothing.” The investigation tests whether institutions can say the same. Religious memory has already acquired reputations, narratives, archives and authority from the people whose lives it contains. Farah's task is not to pretend acquisition never happened, but to expose what was taken, what was freely given and what can still be returned.
+The Common Reflection gives the doctrine its sharpest canonical sentence: “I have witnessed and acquired nothing.” The same test can be put to institutions. Religious memory acquires reputations, narratives, archives and authority from the people whose lives it contains, and the question is what was taken, what was freely given and what can still be returned.
 
 This page avoids major plot revelations. Its spoiler-free relevance lies in the novel's premise: an investigator enters a culture expert in the language of attention and consent, then asks whether a revered institution allowed the people it witnessed to remain authors of their own meaning.
 

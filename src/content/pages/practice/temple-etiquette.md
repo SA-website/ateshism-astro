@@ -54,7 +54,7 @@ cta:
   secondaryHref: "/practice/wednesday/"
 ---
 
-> **Fiction notice:** This visitor's guide describes temples in the invented Ateshi world of *The Ashen Flame*. It is not guidance for a real religious site.
+> **Fiction notice:** This visitor's guide describes temples in the invented Ateshi world of *Leave Her Name Clean*. It is not guidance for a real religious site.
 
 An Ateshi temple can be a place of worship, a kitchen, clinic, school, archive and neighbourhood office within the same complex. A respectful visitor does not need to master an elaborate code. The central expectations are practical: notice the local space, follow guidance, ask before touching or photographing, and never mistake hospitality for compulsory intimacy.
 

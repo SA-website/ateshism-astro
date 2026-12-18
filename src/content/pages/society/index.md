@@ -52,7 +52,7 @@ cta:
   secondaryHref: "/society/marriage/"
 ---
 
-> **Fiction notice:** Ateshi society is part of the invented world of *The Ashen Flame*. It should not be confused with any real Persian, Central Asian or religious culture.
+> **Fiction notice:** Ateshi society is part of the invented world of *Leave Her Name Clean*. It should not be confused with any real Persian, Central Asian or religious culture.
 
 Ateshi society cannot be understood simply by reversing the gender hierarchy of another civilisation. Women possess unusual religious and institutional authority, but status still changes with class, office, language, region, wealth, family and the kind of work a person performs.
 
@@ -96,7 +96,7 @@ The [Temple system](/institutions/temple-system/) is a major social institution.
 
 Care is honoured in Ateshi thought, but care work is not automatically equal or freely chosen. A service system can rely on invisible labour. A family can praise the person who absorbs conflict while doing little to reduce the cost. An institution can make gratitude feel like a ban on criticism.
 
-The Ashen Flame's social world repeatedly asks who is carrying a household, a reputation or a public service—and whether anybody has noticed.
+Leave Her Name Clean's social world repeatedly asks who is carrying a household, a reputation or a public service—and whether anybody has noticed.
 
 ## Touch, clothing and public life
 

@@ -20,7 +20,7 @@ primaryKeyword: "map of the Ateshi world"
 secondaryKeywords:
   - "Ateshi world map"
   - "Ateshi Compact map"
-  - "The Ashen Flame map"
+  - "Leave Her Name Clean map"
   - "fictional Persia map"
   - "Khorasan map novel"
 searchIntent: "informational"
@@ -85,7 +85,7 @@ The map must keep Khorasan inside Persia's national boundary. Earlier worldbuild
 
 ## Central Asia
 
-The principal republics named in the novel are Sogdiana, Bactria, Khwarazm, Turkmenia, Kazakhstan and Kyrgyzstan.
+The principal republics are Sogdiana, Bactria, Khwarazm, Turkmenia, Kazakhstan and Kyrgyzstan.
 
 Samarkand and Bukhara sit within Sogdiana. Bactria lies beyond the upper Oxus and includes territory that alters Afghanistan's familiar outline. Khwarazm follows the lower river, with Turkmenia below it.
 

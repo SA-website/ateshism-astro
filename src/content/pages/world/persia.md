@@ -1,7 +1,7 @@
 ---
 title: "Persia in the Ateshi World"
-seoTitle: "Persia in The Ashen Flame: Government, Cities and Faith"
-description: "Explore fictional alternate Persia in The Ashen Flame: its constitutional monarchy, Tehran, Isfahan, Khorasan, Temple influence and Compact role."
+seoTitle: "Persia in Leave Her Name Clean: Government, Cities and Faith"
+description: "Explore fictional alternate Persia in Leave Her Name Clean: its constitutional monarchy, Tehran, Isfahan, Khorasan, Temple influence and Compact role."
 summary: "Persia is Farah Kianzad's country and a major Ateshi centre: a constitutional monarchy where Parliament governs and religious institutions influence."
 permalink: "/world/persia/"
 section: "world"
@@ -16,7 +16,7 @@ datePublished: "2026-09-02"
 dateModified: "2026-09-02"
 index: true
 follow: true
-primaryKeyword: "Persia in The Ashen Flame"
+primaryKeyword: "Persia in Leave Her Name Clean"
 secondaryKeywords:
   - "fictional alternate Persia"
   - "Ateshi Persia"
@@ -35,7 +35,7 @@ breadcrumbs:
 about:
   - name: "Persia"
     type: "Place"
-    description: "A fictional alternate version of Persia in The Ashen Flame."
+    description: "A fictional alternate version of Persia in Leave Her Name Clean."
     url: "/world/persia/"
 mentions:
   - name: "Tehran"
@@ -56,7 +56,7 @@ cta:
   secondaryHref: "/people/farah-kianzad/"
 ---
 
-> **Fiction notice:** This is an alternate, fictional Persia created for *The Ashen Flame*. It is not a description of the real Islamic Republic of Iran or actual Persian history.
+> **Fiction notice:** This is an alternate, fictional Persia created for *Leave Her Name Clean*. It is not a description of the real Islamic Republic of Iran or actual Persian history.
 
 Persia is Farah Kianzad's country, with Tehran as its capital and Khorasan as a northeastern province. It is one of the principal political, economic and religious centres of the Ateshi world and a powerful member of the Compact.
 
@@ -76,7 +76,7 @@ The [Temple system](/institutions/temple-system/) operates major services and ow
 
 The First Rose cannot legally dismiss a minister, stop legislation or overrule a judge. A government facing a flood may still need thousands of Temple beds, local kitchens and Rose Mothers capable of persuading frightened communities to follow an evacuation order.
 
-This relationship is described succinctly in the novel: Parliament governs, the Temple influences, and Ash Mothers ask everyone for receipts.
+The relationship has a common summary: Parliament governs, the Temple influences, and Ash Mothers ask everyone for receipts.
 
 During Farah's childhood, a dispute over external accounting creates an independent public audit commission with appointments from Parliament, the Temple and professional bodies. The compromise protects oversight without resolving whether sacred money should ever have resisted ordinary examination.
 

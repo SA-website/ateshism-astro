@@ -52,7 +52,7 @@ cta:
   secondaryHref: "/history/1991/"
 ---
 
-> **Fiction notice:** This is an alternate, invented history created for *The Ashen Flame*. It uses real place names but does not describe real Persian, Central Asian, Russian or European history.
+> **Fiction notice:** This is an alternate, invented history created for *Leave Her Name Clean*. It uses real place names but does not describe real Persian, Central Asian, Russian or European history.
 
 Ateshi history begins around twelve centuries before Farah Kianzad's childhood, with Mehr Arahita's experience of the Divine beside a household fire. It does not remain the history of a peaceful religious movement.
 
@@ -110,7 +110,7 @@ Modern Ateshi states are not governed uniformly by priestesses. Persia is a cons
 
 External financial oversight becomes a major constitutional question during Farah's childhood. A compromise creates an independent public audit commission with state, Temple and professional representation. Everybody declares victory; the underlying question of religious wealth remains.
 
-## History in *The Ashen Flame*
+## History in *Leave Her Name Clean*
 
 Farah learns history twice. Children's formation gives her grieving Arahita, open houses and a Flame carried across the world. Ash formation adds taxes, armies, patronage and the record of people who did not invite conquest.
 

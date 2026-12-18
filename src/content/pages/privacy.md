@@ -26,7 +26,7 @@ breadcrumbs:
 about:
   - name: "Ateshism.com Privacy Policy"
     type: "CreativeWork"
-    description: "The privacy and cookie policy for Ateshism.com, a fictional worldbuilding site for the novel The Ashen Flame."
+    description: "The privacy and cookie policy for Ateshism.com, a fictional worldbuilding site for the novel Leave Her Name Clean."
 related:
   - "/start/"
   - "/books/leave-her-name-clean/"
@@ -37,7 +37,7 @@ cta:
 
 ## What this page covers
 
-Ateshism.com is a fan-facing worldbuilding site for the novel *The Ashen Flame* by Alexei Sassani. This page explains the cookies and analytics used on the site.
+Ateshism.com is a fan-facing worldbuilding site for the novel *Leave Her Name Clean* by Alexei Sassani. This page explains the cookies and analytics used on the site.
 
 ## Cookies we use
 

@@ -100,13 +100,13 @@ Children may grow up with several adults whose roles are not captured by a singl
 
 The ideal is that children receive truthful, age-appropriate explanations rather than being recruited to protect adult reputations. Families do not always achieve it. Adults may insist that a change takes nothing away because they need the arrangement to be morally simple.
 
-*The Ashen Flame* begins with nine-year-old Farah recognising that an adult sentence can be sincere and still fail to describe everybody's experience.
+*Leave Her Name Clean* begins with nine-year-old Farah recognising that an adult sentence can be sincere and still fail to describe everybody's experience.
 
 ## Household money and property
 
 Recognised forms define ownership, inheritance and responsibility. Sister-Bond protections can clarify next-of-kin and guardianship among several women. Marriage records can specify property and obligations across a fixed term.
 
-Written equality does not ensure equal outcomes. Training files in the novel show Sacred Circle dissolutions in which the home and children repeatedly remain with the woman despite a statute promising equal division. No single rule states the imbalance; accumulated practice produces it.
+Written equality does not ensure equal outcomes. Practice can leave the home and children with the woman even where a statute promises equal division. No single rule states the imbalance; accumulated practice produces it.
 
 Household status can also follow a person into institutional life. Temple schools may ask whether a household is in good standing. Welfare offices and registries preserve sensitive records. The system's ability to help depends upon information that can also expose or classify.
 

@@ -1,7 +1,7 @@
 ---
 title: "Ateshi Glossary"
-seoTitle: "Ateshi Glossary: Terms from The Ashen Flame"
-description: "Find spoiler-safe definitions of Ateshism, Ash Mothers, Rose Mothers, the Compact, Sister-Bonds and other terms from The Ashen Flame."
+seoTitle: "Ateshi Glossary: Terms from Leave Her Name Clean"
+description: "Find spoiler-safe definitions of Ateshism, Ash Mothers, Rose Mothers, the Compact, Sister-Bonds and other terms from Leave Her Name Clean."
 summary: "An alphabetical, spoiler-safe glossary of the faith, institutions, relationships, places and investigative language used across the fictional Ateshi world."
 permalink: "/glossary/"
 section: "start"
@@ -19,7 +19,7 @@ follow: true
 primaryKeyword: "Ateshi glossary"
 secondaryKeywords:
   - "Ateshism terms"
-  - "The Ashen Flame glossary"
+  - "Leave Her Name Clean glossary"
   - "Ash Mother meaning"
   - "Rose Mother meaning"
   - "Sister-Bond meaning"
@@ -33,7 +33,7 @@ breadcrumbs:
 about:
   - name: "Ateshi glossary"
     type: "CreativeWork"
-    description: "A glossary of fictional terms from Ateshism and The Ashen Flame."
+    description: "A glossary of fictional terms from Ateshism and Leave Her Name Clean."
     url: "/glossary/"
 mentions:
   - name: "Ateshism"
@@ -52,7 +52,7 @@ cta:
   secondaryHref: "/books/leave-her-name-clean/"
 ---
 
-> **Fiction notice:** These terms belong to the invented Ateshi world of *The Ashen Flame*. Definitions avoid major plot spoilers.
+> **Fiction notice:** These terms belong to the invented Ateshi world of *Leave Her Name Clean*. Definitions avoid major plot spoilers.
 
 This glossary provides the canonical public meaning of recurring Ateshi terms. A word may link to a longer page where doctrine, law or historical practice requires more nuance.
 
@@ -68,7 +68,7 @@ A follower of Ateshism, or the adjective for a culture, belief, institution or p
 
 ### Ateshism
 
-The fictional monotheistic religion at the centre of *The Ashen Flame*. Its formal name is *Din-e Atezhan*, the Faith of the Flame. [What Is Ateshism?](/faith/what-is-ateshism/)
+The fictional monotheistic religion at the centre of *Leave Her Name Clean*. Its formal name is *Din-e Atezhan*, the Faith of the Flame. [What Is Ateshism?](/faith/what-is-ateshism/)
 
 ### Ash House
 

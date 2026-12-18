@@ -57,7 +57,7 @@ cta:
   secondaryHref: "/institutions/ash-order/"
 ---
 
-> **Fiction notice:** These institutions belong to Ateshism, the fictional religion in *The Ashen Flame*.
+> **Fiction notice:** These institutions belong to Ateshism, the fictional religion in *Leave Her Name Clean*.
 
 Ateshi institutions grew from a simple problem: a religious community that promises food, care, teaching and shelter must organise the people and resources needed to provide them. Over centuries, household gatherings became temples; service roles became offices; donations became endowments; and spiritual authority became political and economic power.
 
@@ -125,7 +125,7 @@ This makes several questions unavoidable:
 - Can an investigator funded by religious wealth act independently of it?
 - What happens when civil law and sacred reputation demand different outcomes?
 
-Ateshi society has laws, offices and safeguards designed to answer these questions. *The Ashen Flame* is interested in the harder fact that a well-designed system can still fail when people fear the truth it was built to discover.
+Ateshi society has laws, offices and safeguards designed to answer these questions. *Leave Her Name Clean* is interested in the harder fact that a well-designed system can still fail when people fear the truth it was built to discover.
 
 ## Priesthood, work and gender
 

@@ -54,7 +54,7 @@ cta:
   secondaryHref: "/practice/"
 ---
 
-> **Fiction notice:** Wednesday observance is part of the invented religion of Ateshism in *The Ashen Flame*.
+> **Fiction notice:** Wednesday observance is part of the invented religion of Ateshism in *Leave Her Name Clean*.
 
 Wednesday is the principal communal holy day in Ateshism. It is not defined by a single service. Its characteristic movement is from shared responsibility to collective remembrance: care for the neighbourhood, gathering at the temple, worship and a meal.
 
@@ -107,11 +107,11 @@ These connections do not make the ritual self-justifying. A community can repeat
 
 ## What a visitor might notice in Farah's childhood
 
-In Farah's 1991 childhood setting, a visitor may see neighbours cleaning before the working day, queues at temple kitchens and notices assigning practical duties. Inside, ritual space exists alongside the ordinary infrastructure of a large institution. Rose Mothers may move from teaching to a clinic or household consultation without treating these as unrelated kinds of service.
+In the Tehran of Farah's childhood, a visitor may see neighbours cleaning before the working day, queues at temple kitchens and notices assigning practical duties. Inside, ritual space exists alongside the ordinary infrastructure of a large institution. Rose Mothers may move from teaching to a clinic or household consultation without treating these as unrelated kinds of service.
 
 The atmosphere is not that of a silent museum. Some spaces demand stillness; others hold conversation, children, cooking and administration. Visitors should follow local guidance, ask before photographing anyone and remember that neither an embrace nor any other physical greeting is compulsory. The practical guide to [Ateshi temple etiquette](/practice/temple-etiquette/) explains these customs in more detail.
 
-## Wednesday in *The Ashen Flame*
+## Wednesday in *Leave Her Name Clean*
 
 The weekly observance shows Ateshism at its most attractive: communal, embodied and attentive to need. It also makes institutional power visible. The same network that feeds people knows which households are absent, who receives help and which authority arrives at a door.
 

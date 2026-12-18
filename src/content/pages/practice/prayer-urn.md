@@ -54,7 +54,7 @@ cta:
   secondaryHref: "/practice/"
 ---
 
-> **Fiction notice:** The Ateshi prayer urn is an invented ritual from the world of *The Ashen Flame*.
+> **Fiction notice:** The Ateshi prayer urn is an invented ritual from the world of *Leave Her Name Clean*.
 
 An Ateshi prayer urn receives words that may never be spoken aloud. A person writes what they are carrying—a grief, a wish, a shame, a fear or the name of someone lost—and places the paper into a controlled flame. The writing burns unread. Its transformation marks a moment of release.
 

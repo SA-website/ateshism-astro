@@ -36,7 +36,7 @@ mentions:
     url: "/faith/book-of-hidden-flame/"
 related: ["/faith/five-pillars/", "/faith/body/", "/faith/hierarchy-of-love/", "/society/marriage/", "/institutions/ash-order/"]
 cta:
-  primaryLabel: "Discover The Ashen Flame"
+  primaryLabel: "Discover Leave Her Name Clean"
   primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Explore the Ash Order"
   secondaryHref: "/institutions/ash-order/"
@@ -133,7 +133,7 @@ Nor does consent transform every act into something sacred. Agreement removes on
 
 The fifth pillar is therefore a floor, not a complete moral ceiling.
 
-## Consent in *The Ashen Flame*
+## Consent in *Leave Her Name Clean*
 
 The novel tests the difference between a faith possessing sophisticated consent language and an institution being willing to apply it to a beloved figure. Farah Kianzad must examine documents, memories, dependency, public reverence and the cost witnesses paid for speaking.
 

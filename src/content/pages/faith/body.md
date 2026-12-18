@@ -72,7 +72,7 @@ related:
   - "/institutions/rose-mothers/"
   - "/faith/debates-scholarship/"
 cta:
-  primaryLabel: "Discover The Ashen Flame"
+  primaryLabel: "Discover Leave Her Name Clean"
   primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Explore Divine Immanence"
   secondaryHref: "/faith/divine-immanence/"
@@ -80,7 +80,7 @@ cta:
 
 *By Alexei Sassani*
 
-> **Fiction notice:** Ateshism is the fictional religion of *The Ashen Flame*. This article constructs its strongest in-world theological defence. The arguments below are analytical development, not newly discovered scripture, medical advice or proof of a real religion.
+> **Fiction notice:** Ateshism is the fictional religion of *Leave Her Name Clean*. This article constructs its strongest in-world theological defence. The arguments below are analytical development, not newly discovered scripture, medical advice or proof of a real religion.
 
 **Sacred Embodiment** is the second pillar of Ateshism: the belief that a body is not merely a container carried by the true self, but a finite form through which divine presence becomes knowable. Bodies reveal dependence, difference, creation, pleasure, injury, care, change and death. The body does not interrupt spiritual life. It is where spiritual claims become answerable to reality.
 
@@ -130,13 +130,13 @@ The [*Book of the Hidden Flame*](/faith/book-of-hidden-flame/) appeared roughly 
 
 The doctrine's history is therefore layered: founding witness, early teachings, later systematisation, disputed second-book development, centuries of institutional interpretation and modern criticism. A claim can be authentically Ateshi without being a verbatim sentence spoken by Arahita.
 
-### The novel's canonical distinction
+### The doctrinal boundary
 
-Mother Tahereh gives young Farah the doctrinal boundary in exact terms:
+Ateshi teaching states the boundary in exact terms:
 
 > “God is not a woman. A woman is not God. A woman's body is not an idol, and nakedness does not make anyone more divine.”
 
-She then explains manifestation through “birth, creation, care and change.” Farah immediately identifies the difficulty: men are embodied and nourish others; some women never give birth, cannot give birth or do not have breasts. Tahereh does not pretend a single answer has settled the question. The arguments cross Ateshism's seven sects rather than constituting seven new sects.
+Manifestation is explained through “birth, creation, care and change.” The difficulty is immediate: men are embodied and nourish others; some women never give birth, cannot give birth or do not have breasts. The tradition does not pretend a single answer has settled the question. The arguments cross Ateshism's seven sects rather than constituting seven new sects.
 
 Official teaching also rejects a ladder of reproductive worth. Pregnancy does not make a woman more sacred. Fertility does not make her more sacred. Menopause does not make her less sacred. Covering does not diminish manifestation; uncovering does not increase it.
 
@@ -305,7 +305,7 @@ The absence of a breast or reproductive organ does not create an absence of the 
 
 Sacred Embodiment supports treatment and reconstruction when they serve the person. It equally supports declining reconstruction. No priestess may decide that restoring a symbol matters more than the patient's comfort, health or self-understanding.
 
-The person is not a damaged diagram of doctrine. Sometimes, as Zareen tells Farah in the novel, “a body should be allowed to be a body.”
+The person is not a damaged diagram of doctrine. Sometimes a body should simply be allowed to be a body.
 
 ### Illness, disability and dependence
 
@@ -517,7 +517,7 @@ But official denial cannot outweigh visual practice. If monuments and leaders di
 
 **The reply:** Objectification occurs when the person's own purposes become secondary to the observer's use. Sacred Embodiment, completed by consent, makes the lived subject primary. No theological interest creates access.
 
-The risk remains even without touch. Anousheh's body in the novel becomes public theological material through captions and photographs that intend reverence yet sound like possession.
+The risk remains even without touch. A revered woman's portrait can become public theological material, printed on cards and banners that intend reverence yet sound like possession. In *Leave Her Name Clean*, Mother Anousheh's picture is carried in sleeves and slipped under the dinner.
 
 **What survives:** contemplation chosen and controlled by the person. Reverent vocabulary does not cleanse unwanted scrutiny.
 
@@ -688,9 +688,9 @@ The established canon used here does not contain one settled historical answer. 
 
 No. Pleasure can matter spiritually without becoming infallible evidence. Consent, motive, consequence and the other person's experience remain necessary.
 
-## Sacred Embodiment in *The Ashen Flame*
+## Sacred Embodiment in *Leave Her Name Clean*
 
-The novel introduces the doctrine through Farah's adolescent questions, then tests it against institutions and bodies that refuse to behave like diagrams. Women cover and uncover by choice. A cancer survivor declines to turn bodily loss into an edifying symbol. Pregnancy acquires unofficial power that formal theology denies. Anousheh's appearance becomes public devotional property even when the language intends honour.
+The novel meets the doctrine in ordinary moments. At the formation house in Tehran, every girl learns that a woman's body shows the Flame more plainly than anything else in the world. Farah is told that the Unbound Chest is doctrine, and that she is supposed to keep it rather than grumble. And Mother Anousheh's portrait is printed on cards that people carry in their sleeves, kiss and set under their rice, a devotion that intends honour and can sound like possession.
 
 Farah's Ash formation brings the central contradiction into professional focus: if theology decides what an injury, a witness or a leader means before evidence is examined, manifestation has ceased to reveal. It has begun to obscure.
 

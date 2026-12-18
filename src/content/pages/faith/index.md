@@ -2,7 +2,7 @@
 title: "Faith and Theology"
 seoTitle: "Ateshism: Beliefs, Sacred Texts and Theology"
 description: "Explore the fictional faith of Ateshism: the Eternal Flame, Five Pillars, Mehr Arahita, sacred books, embodied theology and modern debates."
-summary: "A reader’s guide to the beliefs, scriptures, founder, moral arguments and unresolved questions that shape Ateshism in The Ashen Flame."
+summary: "A reader’s guide to the beliefs, scriptures, founder, moral arguments and unresolved questions that shape Ateshism in Leave Her Name Clean."
 permalink: "/faith/"
 section: "faith"
 pageType: "hub"
@@ -17,7 +17,7 @@ dateModified: "2026-09-02"
 index: true
 follow: true
 primaryKeyword: "Ateshism beliefs"
-secondaryKeywords: ["Ateshi theology", "Ateshi religion", "religion in The Ashen Flame", "fictional religion"]
+secondaryKeywords: ["Ateshi theology", "Ateshi religion", "religion in Leave Her Name Clean", "fictional religion"]
 searchIntent: "entity-definition"
 schemaType: "CollectionPage"
 breadcrumbs:
@@ -26,7 +26,7 @@ breadcrumbs:
 about:
   - name: "Ateshism"
     type: "DefinedTerm"
-    description: "The fictional religion at the centre of The Ashen Flame and the Ateshi world."
+    description: "The fictional religion at the centre of Leave Her Name Clean and the Ateshi world."
     url: "/faith/what-is-ateshism/"
 mentions:
   - name: "Mehr Arahita"
@@ -35,13 +35,13 @@ mentions:
     url: "/faith/mehr-arahita/"
 related: ["/faith/what-is-ateshism/", "/faith/five-pillars/", "/faith/eternal-flame/", "/faith/debates-scholarship/"]
 cta:
-  primaryLabel: "Discover The Ashen Flame"
+  primaryLabel: "Discover Leave Her Name Clean"
   primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Start with Ateshism"
   secondaryHref: "/faith/what-is-ateshism/"
 ---
 
-> **Fiction notice:** Ateshism is a fictional religion created for *The Ashen Flame* and the wider Ateshi world.
+> **Fiction notice:** Ateshism is a fictional religion created for *Leave Her Name Clean* and the wider Ateshi world.
 
 Ateshism begins with a simple claim whose consequences are anything but simple: the Divine is not absent from the world. It is present within bodies, matter, grief, desire, work and relationship. The **Eternal Flame** is the faith’s central sign of that immanence—not a god to be worshipped, but a model of light, transformation and presence shared without loss.
 
@@ -51,7 +51,7 @@ This section explores the faith as believers, institutions and critics understan
 
 ### [What Is Ateshism?](/faith/what-is-ateshism/)
 
-A concise introduction to the religion, its founder, sacred texts, worship, priesthood and place in *The Ashen Flame*. This is the best starting point for a reader entering the world for the first time.
+A concise introduction to the religion, its founder, sacred texts, worship, priesthood and place in *Leave Her Name Clean*. This is the best starting point for a reader entering the world for the first time.
 
 ### [The Eternal Flame](/faith/eternal-flame/)
 
@@ -124,8 +124,8 @@ The [Debates and Scholarship](/faith/debates-scholarship/) section gathers argum
 
 Ateshi scholars, reformers, traditionalists and secular critics answer these questions differently. The site will preserve those disagreements rather than issuing a single convenient verdict.
 
-## Faith in *The Ashen Flame*
+## Faith in *Leave Her Name Clean*
 
-In *The Ashen Flame*, theology determines what characters recognise as love, evidence, authority and violation. Farah Kianzad’s work as an Ash Mother places her inside an institution built to investigate the religious power she also understands from within.
+In *Leave Her Name Clean*, theology determines what characters recognise as love, evidence, authority and violation. Farah Kianzad’s work as an Ash Mother places her inside an institution built to investigate the religious power she also understands from within.
 
 The story’s central question is not whether beautiful principles exist. It is whether people will apply them when the truth threatens someone they have already decided to revere.

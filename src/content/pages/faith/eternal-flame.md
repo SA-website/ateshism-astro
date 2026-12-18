@@ -32,7 +32,7 @@ about:
 mentions:
   - name: "Ateshism"
     type: "DefinedTerm"
-    description: "A fictional religion in The Ashen Flame and the Ateshi world."
+    description: "A fictional religion in Leave Her Name Clean and the Ateshi world."
     url: "/faith/what-is-ateshism/"
   - name: "Mehr Arahita"
     type: "Person"
@@ -40,7 +40,7 @@ mentions:
     url: "/faith/mehr-arahita/"
 related: ["/faith/what-is-ateshism/", "/faith/fire/", "/faith/five-pillars/", "/practice/wednesday/"]
 cta:
-  primaryLabel: "Discover The Ashen Flame"
+  primaryLabel: "Discover Leave Her Name Clean"
   primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Why fire?"
   secondaryHref: "/faith/fire/"
@@ -50,7 +50,7 @@ The **Eternal Flame** is Ateshism’s principal name and symbol for the one Divi
 
 Physical sacred fires matter because they train attention. They do not contain God.
 
-> Ateshism and the Eternal Flame are fictional elements of *The Ashen Flame*.
+> Ateshism and the Eternal Flame are fictional elements of *Leave Her Name Clean*.
 
 ## One Divine, many names
 
@@ -116,7 +116,7 @@ That answer creates a difficult question: if the Divine is present in everything
 
 The tradition has no universally accepted answer that makes the problem disappear. The Eternal Flame remains a doctrine of presence, not an easy explanation for every use people make of their freedom.
 
-## The Eternal Flame in *The Ashen Flame*
+## The Eternal Flame in *Leave Her Name Clean*
 
 The symbol runs through the novel’s religious language, temples and institutions, but it is never only decorative. The question beneath it is whether recognition changes conduct. A person may speak beautifully about shared sacred presence and still refuse to see the person in front of them.
 

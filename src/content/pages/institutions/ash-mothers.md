@@ -40,7 +40,7 @@ about:
 mentions:
   - name: "Farah Kianzad"
     type: "Person"
-    description: "The fictional Ash Mother and central investigator in The Ashen Flame."
+    description: "The fictional Ash Mother and central investigator in Leave Her Name Clean."
     url: "/people/farah-kianzad/"
 related:
   - "/institutions/ash-order/"
@@ -54,7 +54,7 @@ cta:
   secondaryHref: "/institutions/ash-ranks/"
 ---
 
-> **Fiction notice:** Ash Mothers are fictional investigators in *The Ashen Flame*. This non-spoiler page describes their institution rather than the novel's case outcome.
+> **Fiction notice:** Ash Mothers are fictional investigators in *Leave Her Name Clean*. This non-spoiler page describes their institution rather than the novel's case outcome.
 
 Ash Mothers are the ordained investigators of Ateshism's [Ash Order](/institutions/ash-order/). They examine religious institutions, accounts, clergy and allegations in which sacred authority may have enabled harm or protected a reputation from scrutiny.
 
@@ -124,7 +124,7 @@ Ateshi consent doctrine therefore governs investigative method. A witness should
 
 These safeguards are not perfect. Dependence, fear and reverence can remain even after a form is signed. Good investigation recognises that a procedural “yes” is evidence of a process, not proof that power disappeared.
 
-## Ash Mothers in *The Ashen Flame*
+## Ash Mothers in *Leave Her Name Clean*
 
 [Farah Kianzad](/people/farah-kianzad/), the novel's central character, is an Ash Mother. Her profession gives her access to Ateshism's official mechanisms of truth while binding her to the culture whose story she must examine.
 

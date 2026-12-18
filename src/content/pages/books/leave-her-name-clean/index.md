@@ -104,7 +104,7 @@ The story counts down to the Renewal, the spring festival at which Anousheh is e
 | Central character | Farah Kianzad, an Ash Mother |
 | Genre | Alternate-history mystery and investigation |
 | Formats | Kindle ebook and paperback (6 × 9 in, 322 pages) |
-| Edition | A complete rewrite of *The Ashen Flame* |
+| Edition | A complete rewrite of *Leave Her Name Clean* |
 | Spoiler level on this page | Premise and opening only |
 
 ## The people at the centre

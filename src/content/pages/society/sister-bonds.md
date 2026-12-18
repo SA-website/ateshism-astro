@@ -22,7 +22,7 @@ secondaryKeywords:
   - "Ateshi plural household"
   - "Farah Kianzad family"
   - "same-sex relationships Ateshism"
-  - "Sister-Bonds The Ashen Flame"
+  - "Sister-Bonds Leave Her Name Clean"
 searchIntent: "entity-definition"
 schemaType: "Article"
 breadcrumbs:
@@ -54,7 +54,7 @@ cta:
   secondaryHref: "/books/leave-her-name-clean/extract/"
 ---
 
-> **Fiction and spoiler notice:** Sister-Bonds are invented for the Ateshi world. This page contains family circumstances introduced at the beginning of *The Ashen Flame*, but no later investigation spoilers.
+> **Fiction and spoiler notice:** Sister-Bonds are invented for the Ateshi world. This page contains family circumstances introduced at the beginning of *Leave Her Name Clean*, but no later investigation spoilers.
 
 A **Sister-Bond** is a sacred and civilly recognised relationship between women in Ateshi society. It can create its own household or exist alongside an established marriage, producing a plural family whose practical obligations require more than religious recognition.
 
@@ -93,15 +93,13 @@ Ateshi society can be more articulate about the entering woman's autonomy than a
 
 ## Farah's childhood household
 
-In Chapter One of *The Ashen Flame*, Farah is nine years old when her mother, Behnoosh, tells her that Parvin will begin coming to the house more often. Behnoosh names the relationship as a Sister-Bond and insists that it takes nothing from Farah or her father, Omid.
+In *Leave Her Name Clean*, Farah is nine years old when her mother, Behnoosh, tells her that Parvin will begin coming to the house more often. Behnoosh names the relationship as a Sister-Bond and insists that it takes nothing from Farah or her father, Omid.
 
-Farah immediately asks why her father is upset.
+Farah looks at the broken courtyard tiles and asks whether her father knows.
 
 The scene establishes the novel's moral method. Behnoosh is not lying about loving her family. Parvin is not an intruder without kindness. Omid's anger does not give him ownership of his wife. Yet the claim that nothing is taken proves too simple for the life occurring around it.
 
-Omid's most important act is refusing to give Farah a comforting falsehood. He tells her he does not yet know whether the arrangement takes nothing away, and that he would rather give her an honest answer than a nicer one.
-
-[Read the official Chapter One extract](/books/leave-her-name-clean/extract/).
+Later that night Farah finds her father sitting in the dark kitchen with his tea going cold and both hands pressed flat on the table. He does not explain. "Go to bed, Farah-jan," he says.
 
 ## Children and explanation
 
@@ -129,5 +127,5 @@ The strongest case for Sister-Bonds is straightforward: women can love, build ho
 
 The difficult question is also straightforward: how does a society protect that freedom without treating another household member's grief as evidence of moral failure?
 
-*The Ashen Flame* does not answer by condemning the bond. It follows Farah as she learns to separate a form's legitimacy from the claim that every use of it distributes power fairly.
+*Leave Her Name Clean* does not answer by condemning the bond. It follows Farah as she learns to separate a form's legitimacy from the claim that every use of it distributes power fairly.
 

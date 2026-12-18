@@ -22,7 +22,7 @@ secondaryKeywords:
   - "Ateshi Temporary Marriage"
   - "Ateshi marriage law"
   - "Ateshi partnerships"
-  - "marriage in The Ashen Flame"
+  - "marriage in Leave Her Name Clean"
 searchIntent: "informational"
 schemaType: "Article"
 breadcrumbs:
@@ -68,7 +68,7 @@ A Sacred Circle assumes continuity without claiming that dissolution is impossib
 
 The form is culturally associated with permanence, household formation and a public willingness to build an undetermined future together. That expectation can provide stability. It can also make ending the relationship feel like the failure of a sacred claim rather than the conclusion of a human one.
 
-Dissolution rules formally protect equal division. Practice does not always follow the balance promised in statute. Ash training materials in the novel repeatedly show homes and children remaining with women after separation. The pattern emerges through decisions and expectations rather than an openly unequal sentence in law.
+Dissolution rules formally protect equal division. Practice does not always follow the balance promised in statute. The pattern emerges through decisions and expectations rather than an openly unequal sentence in law.
 
 ## Temporary Marriage
 
@@ -91,7 +91,6 @@ The main agreement may be short. Its supporting medical and civil provisions are
 - confidentiality within the limits of law;
 - procedures for complaint or early dissolution.
 
-The detail reflects an Ateshi administrative principle expressed humorously in the novel: desire may be brief, but biology is administrative.
 
 ## Pregnancy and parenthood
 

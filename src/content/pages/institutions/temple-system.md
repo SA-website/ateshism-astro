@@ -54,7 +54,7 @@ cta:
   secondaryHref: "/practice/temple-etiquette/"
 ---
 
-> **Fiction notice:** The Ateshi Temple system is an invented institution in the world of *The Ashen Flame*.
+> **Fiction notice:** The Ateshi Temple system is an invented institution in the world of *Leave Her Name Clean*.
 
 The Ateshi Temple system is a network of religious institutions whose work extends far beyond worship. Temples maintain sacred flames and communal rites, but many also operate kitchens, clinics, schools, libraries, welfare funds, archives and professional services.
 
@@ -131,5 +131,5 @@ The system's strongest defence and greatest risk arise from the same fact: peopl
 
 A Rose Mother who remembers a family across generations may notice a crisis before any state office does. She may also possess knowledge and moral authority no ordinary official could acquire. A school can widen opportunity and transmit an institution's preferred history. An endowed clinic can save lives and make criticism feel ungrateful.
 
-Ateshi institutional theory answers this danger with records, divided responsibilities, civil law and independent investigation. *The Ashen Flame* asks what happens when those safeguards confront a revered reputation. A service institution remains worthy of trust only if the people it helps are free to question it.
+Ateshi institutional theory answers this danger with records, divided responsibilities, civil law and independent investigation. *Leave Her Name Clean* asks what happens when those safeguards confront a revered reputation. A service institution remains worthy of trust only if the people it helps are free to question it.
 

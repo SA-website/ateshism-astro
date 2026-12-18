@@ -20,7 +20,7 @@ primaryKeyword: "Ateshi world"
 secondaryKeywords:
   - "Ateshi Compact"
   - "fictional Persia"
-  - "Khorasan The Ashen Flame"
+  - "Khorasan Leave Her Name Clean"
   - "Ateshism world map"
   - "alternate history Central Asia"
 searchIntent: "informational"
@@ -33,7 +33,7 @@ breadcrumbs:
 about:
   - name: "The Ateshi world"
     type: "Place"
-    description: "The fictional alternate geopolitical world of The Ashen Flame."
+    description: "The fictional alternate geopolitical world of Leave Her Name Clean."
     url: "/world/"
 mentions:
   - name: "The Compact"
@@ -52,7 +52,7 @@ cta:
   secondaryHref: "/world/compact/"
 ---
 
-> **Fiction notice:** The Ateshi world is an alternate setting created for *The Ashen Flame*. It uses real geographical names within invented political and religious history.
+> **Fiction notice:** The Ateshi world is an alternate setting created for *Leave Her Name Clean*. It uses real geographical names within invented political and religious history.
 
 The Ateshi world stretches from Persia and the Indus through Central Asia and the Caucasus into Russia, Ukraine, Belarus, Moldova and the Baltic states. Its modern states are connected through the Compact, a shared religious inheritance and Common Persian as a language of institutions.
 

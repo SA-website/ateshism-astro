@@ -32,11 +32,11 @@ about:
 mentions:
   - name: "Ateshism"
     type: "DefinedTerm"
-    description: "A fictional religion in The Ashen Flame and the Ateshi world."
+    description: "A fictional religion in Leave Her Name Clean and the Ateshi world."
     url: "/faith/what-is-ateshism/"
 related: ["/faith/what-is-ateshism/", "/faith/book-of-hidden-flame/", "/faith/body/", "/faith/consent/"]
 cta:
-  primaryLabel: "Discover The Ashen Flame"
+  primaryLabel: "Discover Leave Her Name Clean"
   primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Start with the Five Pillars"
   secondaryHref: "/faith/five-pillars/"
@@ -140,7 +140,7 @@ These labels describe tendencies, not uniform parties.
 
 A person can be devout and institutionally radical, conservative in worship and progressive on ordination, or secular while defending the historical importance of Arahita’s ethics.
 
-## Scholarship in *The Ashen Flame*
+## Scholarship in *Leave Her Name Clean*
 
 The novel places abstract debates inside records, bodies and consequences. Farah Kianzad does not investigate theology as a seminar exercise. She must decide what a principle means when memory is uncertain, power is unequal and a civilisation’s beloved story depends on the answer.
 

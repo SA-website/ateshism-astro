@@ -73,7 +73,7 @@ related:
   - "/society/sister-bonds/"
   - "/faith/debates-scholarship/"
 cta:
-  primaryLabel: "Discover The Ashen Flame"
+  primaryLabel: "Discover Leave Her Name Clean"
   primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Explore the Five Pillars"
   secondaryHref: "/faith/five-pillars/"
@@ -81,7 +81,7 @@ cta:
 
 *By Alexei Sassani*
 
-> **Fiction notice:** Ateshism is the fictional religion of *The Ashen Flame*. This article develops its strongest in-world theological case. The analytical distinctions below are reasoned commentary, not newly discovered scripture or proof of a real religion.
+> **Fiction notice:** Ateshism is the fictional religion of *Leave Her Name Clean*. This article develops its strongest in-world theological case. The analytical distinctions below are reasoned commentary, not newly discovered scripture or proof of a real religion.
 
 The **Hierarchy of Love** is the fourth pillar of Ateshism: the teaching that love becomes morally intelligible through the care, truth, protection, repair and responsibility it produces. Feeling matters, but feeling alone cannot establish that love is good. Sacred language matters, but it cannot excuse indifference. A person who claims love acquires reasons to act—and reasons not to make the beloved pay for the claim.
 
@@ -120,25 +120,17 @@ The fifth pillar, [Consent as Cosmic Principle](/faith/consent/), received its f
 
 No invented founder-era verse can make that tension disappear. The intellectually honest approach is to distinguish the early claim—that love must become responsible action—from the later framework that tests action against refusal, power and the real possibility of departure.
 
-### The novel's clearest formulation
+### The test of conduct
 
-During Farah Kianzad's Ash formation, Mother Ferishteh watches trainees help a woman return from a punitive run. One takes her burden, another loosens a strap, another offers water. Ferishteh says:
+The fourth pillar's governing test is conduct rather than feeling. Love cannot be verified by inspecting the magnificence of an emotion. It becomes publicly answerable through what a person does for those in their care.
 
-> “Love is not what the Flame feels. It is what its warmth makes you do.”
-
-The line is a character's teaching in *The Ashen Flame*, not a quotation placed in Arahita's mouth. It gives the fourth pillar its governing test. Love cannot be verified by inspecting the magnificence of an emotion. It becomes publicly answerable through conduct.
-
-The scene also keeps the doctrine from becoming abstract charity. Care is exact: take the weight, loosen what injures, give water, remain until the person can drink. The act does not need grandeur to possess theological weight.
+The test keeps the doctrine from becoming abstract charity. Care is exact: take the weight, loosen what injures, give water, remain until the person can drink. The act does not need grandeur to possess theological weight.
 
 ### The corrective inside family life
 
-The novel supplies an equally important negative statement. Looking back on the effects of a Sister-Bond upon an existing household, Parvin says:
+The novel is equally alert to the doctrine's collateral cost. In the first chapter's flashback, nine-year-old Farah is told that a Sister-Bond takes nothing from the household, and she can tell, even then, the difference between being told what is wrong and being told what is going to happen. One relationship may be genuine while its arrangement imposes foreseeable costs on people who did not choose it.
 
-> “Love wasn't an excuse to make somebody else's life unbearable.”
-
-This does not condemn the Sister-Bond, nor does it grant an existing partner ownership over another adult. It identifies the doctrine's collateral problem: one relationship may be genuine while its arrangement imposes foreseeable costs on people who did not choose it.
-
-A hierarchy that considers only the chooser and the chosen is incomplete. Children, partners, dependants and other members of a household remain moral subjects. Their pain is not proof that every change is wrong; neither is the sacred status of a relationship proof that its consequences are just.
+A hierarchy that considers only the chooser and the chosen is incomplete. Children, partners, dependants and other members of the household also bear the arrangement.
 
 ### Service before theory
 
@@ -693,9 +685,9 @@ Because Ateshi theology claims that relationship can make another person's good 
 
 Consent identifies a boundary: love cannot override refusal or manufacture access. The Hierarchy of Love asks a further question: among the actions that remain permissible, what care, truth, protection and responsibility are actually required?
 
-## The Hierarchy of Love in *The Ashen Flame*
+## The Hierarchy of Love in *Leave Her Name Clean*
 
-*The Ashen Flame* does not present the fourth pillar as a solved chart. Farah's work repeatedly places affection beside evidence: love for parents, teachers, partners, institutions and sacred figures; the duties those bonds create; and the injuries that occur when reverence becomes immunity.
+*Leave Her Name Clean* does not present the fourth pillar as a solved chart. Farah's work repeatedly places affection beside evidence: love for parents, teachers, partners, institutions and sacred figures; the duties those bonds create; and the injuries that occur when reverence becomes immunity.
 
 Her Ash formation gives the doctrine its clearest constructive image. Someone carries water. Others notice the injury, remove the burden and remain beside the person. The act is neither spectacular nor private sentiment. Warmth becomes work.
 

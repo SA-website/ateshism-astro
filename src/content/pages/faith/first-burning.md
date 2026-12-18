@@ -68,7 +68,7 @@ related:
   - "/faith/five-pillars/"
   - "/faith/debates-scholarship/"
 cta:
-  primaryLabel: "Discover The Ashen Flame"
+  primaryLabel: "Discover Leave Her Name Clean"
   primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Meet Mehr Arahita"
   secondaryHref: "/faith/mehr-arahita/"
@@ -76,7 +76,7 @@ cta:
 
 *By Alexei Sassani*
 
-> **Fiction notice:** Ateshism is the fictional religion of *The Ashen Flame*. This article distinguishes the novel's canon from later in-world theological interpretation. It does not present a fictional religious experience as proof of a real religion.
+> **Fiction notice:** Ateshism is the fictional religion of *Leave Her Name Clean*. This article distinguishes the novel's canon from later in-world theological interpretation. It does not present a fictional religious experience as proof of a real religion.
 
 The **First Burning** is the founding experience of Ateshism: the moment [Mehr Arahita](/faith/mehr-arahita/), grieving the death of her infant daughter beside a household fire, recognised a sacred presence that did not remove, explain or condemn her grief. Ateshi tradition does not describe the event as the first arrival of the Divine, a physical burning, a spoken command or Arahita's transformation into a goddess. It is remembered as a recognition of what was already present.
 
@@ -109,13 +109,13 @@ The theological question is therefore not merely **what happened to Arahita?** I
 
 ### The children's account
 
-In *The Ashen Flame*, Mother Golpar tells young Farah Kianzad the form of the story given to children. Arahita has lost her baby. She sits beside a fire in such grief that she fears the sadness might swallow her. Instead of the fire going out, she feels it answer her:
+Ateshi children are taught a form of the story. Arahita has lost her baby. She sits beside a fire in such grief that she fears the sadness might swallow her. Instead of the fire going out, she feels it answer her:
 
 > “Not with words. Just—a kind of warmth that told her the sadness itself was sacred. That she didn't have to be anywhere else, or feel anything else, to be close to what was holy. That grief, held honestly, was already a kind of prayer.”
 
-When a child asks whether the fire fixed Arahita's sadness, Golpar says it did not. The story offers company, honesty and freedom from shame, not cure.
+The story does not claim that the fire fixed Arahita's sadness. It offers company, honesty and freedom from shame, not cure.
 
-This is canonical narrative, but it is deliberately identified as a **children's version**, not a transcript of the event. Golpar translates a difficult doctrine into language a child can carry. The speech tells the reader what Ateshi formation wants the story to mean; it does not provide direct access to Arahita's private experience.
+This is canonical narrative, but it is deliberately identified as a **children's version**, not a transcript of the event. The story translates a difficult doctrine into language a child can carry. The speech tells the reader what Ateshi formation wants the story to mean; it does not provide direct access to Arahita's private experience.
 
 ### The historical minimum
 
@@ -511,9 +511,9 @@ The First Burning decentralises authority only if ordinary people remain free to
 
 ### 3. The children's story is too gentle to be historical evidence
 
-**The objection.** Mother Golpar is comforting children, not conducting textual criticism. “The fire answered” and “grief was prayer” may reflect modern pastoral theology projected onto an inaccessible founder.
+**The objection.** The story told to children is comforting them, not conducting textual criticism. “The fire answered” and “grief was prayer” may reflect modern pastoral theology projected onto an inaccessible founder.
 
-**The reply.** Correct. The story is evidence of received meaning, not a verbatim witness statement. The article's historical minimum is deliberately narrower than Golpar's interpretation.
+**The reply.** Correct. The story is evidence of received meaning, not a verbatim witness statement. The article's historical minimum is deliberately narrower than the children's interpretation.
 
 **What survives.** The objection limits historical confidence decisively. It does not show that no founding experience occurred; it shows that the children's version cannot prove its details.
 
@@ -710,15 +710,13 @@ It can provide personal warrant to the experiencer and contribute to a cumulativ
 
 It means Ateshi scripture is understood as revelation expressed through a human witness rather than perfect divine dictation. Arahita remains responsible, historical and fallible in her wording.
 
-## The First Burning in *The Ashen Flame*
+## The First Burning in *Leave Her Name Clean*
 
-The novel introduces the event through a lesson given to children because the story first functions as shelter. Young Farah is living among adult tensions she cannot resolve. Mother Golpar does not give her a system. She gives her permission to stop treating an unnamed ache as a problem that must be solved before it may be carried honestly.
-
-Omid later gives the children's teaching its restrained human meaning. The fire did not fix the sadness; it meant Arahita did not have to face it as though she were alone. The scene matters because the novel never requires Farah—or the reader—to prove the metaphysics before understanding the mercy in that idea.
+The novel does not retell the First Burning. It assumes it as background. At the formation house in Tehran, every girl learns that the Flame is the Divine's sign, not the Divine, and that Mehr Arahita was the First Witness, a woman who saw it and wrote it down.
 
 As Farah grows into Ash formation, mercy becomes an evidential question. A tradition founded on a witness rather than a gatekeeper must decide whether living witnesses may contradict beloved institutions. A scripture spoken through a human being cannot make later sacred figures infallible. A religion that claims recognition is available to everyone must listen when another person's experience does not match the authorised account.
 
-The First Burning therefore establishes the novel's central tension in miniature: experience matters, interpretation is fallible, care can be real, and reverence cannot settle the evidence.
+The First Burning therefore frames the tension the novel inherits: experience matters, interpretation is fallible, care can be real, and reverence cannot settle the evidence.
 
 ## Theological verdict
 

@@ -52,7 +52,7 @@ cta:
   secondaryHref: "/institutions/ash-mothers/"
 ---
 
-> **Fiction notice:** This is the canonical rank structure of the fictional Ash Order in *The Ashen Flame*.
+> **Fiction notice:** This is the canonical rank structure of the fictional Ash Order in *Leave Her Name Clean*.
 
 The Ash Order has nine formal grades, from Apprentice to Keeper of Ashes. Advancement depends upon examinations, supervised casework, defended findings and demonstrated command ability. It is never automatic.
 

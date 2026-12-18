@@ -42,7 +42,7 @@ about:
 mentions:
   - name: "Ateshism"
     type: "DefinedTerm"
-    description: "The fictional religion of the Ateshi world and The Ashen Flame."
+    description: "The fictional religion of the Ateshi world and Leave Her Name Clean."
     url: "/faith/what-is-ateshism/"
   - name: "Sacred Embodiment"
     type: "DefinedTerm"
@@ -74,7 +74,7 @@ cta:
   secondaryHref: "/faith/consent/"
 ---
 
-> **Fiction notice:** Ateshism and the Unbound Chest doctrine are elements of the fictional world of *The Ashen Flame*. This article presents an in-world theological argument and discusses bodies and clothing in non-graphic terms.
+> **Fiction notice:** Ateshism and the Unbound Chest doctrine are elements of the fictional world of *Leave Her Name Clean*. This article presents an in-world theological argument and discusses bodies and clothing in non-graphic terms.
 
 The **Unbound Chest doctrine** teaches that neither clothing nor its absence can increase, reduce or certify the sacred worth of a woman’s body. Because the body possesses its dignity before anyone interprets it, no priesthood, family, state or crowd may require concealment as proof of modesty—or openness as proof of courage, liberation or faith.
 
@@ -587,9 +587,9 @@ Only for a legitimate function such as safety, hygiene or a narrowly defined tas
 
 Because misuse reveals the continuing problem the doctrine names: institutions want bodies to display the institution’s preferred meaning. The answer is to enforce the boundary more seriously, not return ownership of the boundary to power.
 
-## The doctrine in *The Ashen Flame*
+## The doctrine in *Leave Her Name Clean*
 
-In *The Ashen Flame*, the doctrine appears in classrooms, training, clothing, worship and public controversy. Its most concise explanation comes during Farah Kianzad’s formation: one trainee uses support, another does not, and neither is more devout.
+In *Leave Her Name Clean*, the doctrine appears in classrooms, training, clothing, worship and public controversy. Its most concise explanation comes during Farah Kianzad’s formation: one trainee uses support, another does not, and neither is more devout.
 
 The novel does not present the doctrine as a solved achievement. Farah recognises the difference between a civilisation possessing excellent language for freedom and an individual being able to use that freedom without social cost.
 

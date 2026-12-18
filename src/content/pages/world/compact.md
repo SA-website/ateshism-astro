@@ -21,7 +21,7 @@ secondaryKeywords:
   - "the Compact Ateshism"
   - "Ateshi Compact members"
   - "Compact Common Persian"
-  - "The Ashen Flame politics"
+  - "Leave Her Name Clean politics"
   - "fictional international union"
 searchIntent: "entity-definition"
 schemaType: "Article"
@@ -53,7 +53,7 @@ cta:
   secondaryHref: "/world/persia/"
 ---
 
-> **Fiction notice:** The Compact is an invented international structure in the alternate world of *The Ashen Flame*.
+> **Fiction notice:** The Compact is an invented international structure in the alternate world of *Leave Her Name Clean*.
 
 The **Compact** connects independent Ateshi-majority states through common arrangements for movement, trade, professional recognition and institutional cooperation. It is not a single country, a synonym for Ateshism or the legal continuation of a unified empire.
 
@@ -77,7 +77,7 @@ These countries are Ateshi-majority in the modern setting. Their governments, la
 
 ## What the Compact does
 
-The clearest functions shown in the novel are:
+The Compact's clearest functions are:
 
 | Function | Everyday effect |
 |---|---|
@@ -139,9 +139,9 @@ Trade, professional movement and shared standards can be genuinely beneficial wh
 
 The [history of the Ateshi world](/history/) keeps those accounts beside the institutional achievements that followed.
 
-## The Compact in *The Ashen Flame*
+## The Compact in *Leave Her Name Clean*
 
-Farah first experiences the wider Compact materially during her 1999 train journey to Isfahan: a Baltic student with a sister working in Shiraz, a businessman using common trade papers, Persian fuel moving north and imported food in the dining car.
+Farah meets the wider Compact in the work itself: a Persian Ash Mother whose authority is recognised across the border in Sogdiana, records that move between Sogdian and Persian offices, and common trade papers on freight crossing the corridor.
 
-The Samarkand investigation later demonstrates its investigative reality. Records and authority travel across Sogdian and Persian institutions, but no treaty can make the communities involved interpret a famous Rose Mother in the same way.
+The Samarkand investigation demonstrates its investigative reality. Records and authority travel across Sogdian and Persian institutions, but no treaty can make the communities involved interpret a famous Rose Mother in the same way.
 

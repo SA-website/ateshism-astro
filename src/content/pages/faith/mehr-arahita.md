@@ -27,16 +27,16 @@ breadcrumbs:
 about:
   - name: "Mehr Arahita"
     type: "Person"
-    description: "The fictional founding witness of Ateshism in The Ashen Flame and the Ateshi world."
+    description: "The fictional founding witness of Ateshism in Leave Her Name Clean and the Ateshi world."
     url: "/faith/mehr-arahita/"
 mentions:
   - name: "Ateshism"
     type: "DefinedTerm"
-    description: "A fictional religion in The Ashen Flame and the Ateshi world."
+    description: "A fictional religion in Leave Her Name Clean and the Ateshi world."
     url: "/faith/what-is-ateshism/"
 related: ["/faith/what-is-ateshism/", "/faith/eternal-flame/", "/faith/book-of-fire/", "/faith/book-of-hidden-flame/"]
 cta:
-  primaryLabel: "Discover The Ashen Flame"
+  primaryLabel: "Discover Leave Her Name Clean"
   primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Read about the Book of Fire"
   secondaryHref: "/faith/book-of-fire/"
@@ -119,7 +119,7 @@ The result is not one uncontested Arahita but several overlapping memories: grie
 
 Ateshi scholarship is most credible when it admits the difference between the historical woman, the teachings attributed to her and the civilisation later built in her name.
 
-## Mehr Arahita in *The Ashen Flame*
+## Mehr Arahita in *Leave Her Name Clean*
 
 Arahita’s life is not the novel’s central plot, but her language shapes the world Farah Kianzad investigates. The story repeatedly tests whether institutions descended from practical care can still recognise domination when it appears inside a revered religious life.
 

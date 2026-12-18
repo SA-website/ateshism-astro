@@ -38,7 +38,7 @@ about:
 mentions:
   - name: "Ateshism"
     type: "DefinedTerm"
-    description: "The fictional religion at the centre of The Ashen Flame."
+    description: "The fictional religion at the centre of Leave Her Name Clean."
     url: "/faith/what-is-ateshism/"
 related:
   - "/practice/wednesday/"
@@ -49,11 +49,11 @@ related:
 cta:
   primaryLabel: "Explore Wednesday Worship"
   primaryHref: "/practice/wednesday/"
-  secondaryLabel: "Discover The Ashen Flame"
+  secondaryLabel: "Discover Leave Her Name Clean"
   secondaryHref: "/books/leave-her-name-clean/"
 ---
 
-> **Fiction notice:** Ateshism and every practice described here belong to the fictional world of *The Ashen Flame*. They are not the customs of a real-world religion.
+> **Fiction notice:** Ateshism and every practice described here belong to the fictional world of *Leave Her Name Clean*. They are not the customs of a real-world religion.
 
 Ateshi practice is built around a demanding question: if the Divine is present within ordinary existence, what should a person do differently on an ordinary day?
 
@@ -103,7 +103,7 @@ The most formal foot greeting has its own history and asymmetries. It should not
 
 Ateshism's practices are not presented as a moral shortcut. A clean threshold can coexist with a neglected neighbour. A consent formula can conceal pressure. A temple can feed a city while defending its own prestige. The religion's rituals give believers tools for attention and accountability; they do not guarantee that believers will use them honestly.
 
-That gap between doctrine and conduct is central to *The Ashen Flame*. The novel's institutions know how to speak about service, presence and consent. Its investigation asks whether they will honour those principles when reverence and evidence point in opposite directions.
+That gap between doctrine and conduct is central to *Leave Her Name Clean*. The novel's institutions know how to speak about service, presence and consent. Its investigation asks whether they will honour those principles when reverence and evidence point in opposite directions.
 
 ## Explore Ateshi practice
 

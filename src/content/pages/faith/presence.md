@@ -76,7 +76,7 @@ related:
   - "/faith/five-pillars/"
   - "/faith/debates-scholarship/"
 cta:
-  primaryLabel: "Discover The Ashen Flame"
+  primaryLabel: "Discover Leave Her Name Clean"
   primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Explore the Five Pillars"
   secondaryHref: "/faith/five-pillars/"
@@ -84,7 +84,7 @@ cta:
 
 *By Alexei Sassani*
 
-> **Fiction notice:** Ateshism is the fictional religion of *The Ashen Flame*. This article presents its strongest in-world theology while distinguishing publication canon from later interpretation. It is not advice about mental health, attention disorders or religious practice in the real world.
+> **Fiction notice:** Ateshism is the fictional religion of *Leave Her Name Clean*. This article presents its strongest in-world theology while distinguishing publication canon from later interpretation. It is not advice about mental health, attention disorders or religious practice in the real world.
 
 **Presence as Purification** is the third pillar of Ateshism: the disciplined refusal to let convenience, fear, shame, inherited story or desire decide what is seen before reality has been allowed to appear. It asks a person to attend truthfully to experience, motive and consequence, then to distinguish observation from interpretation and interpretation from wish.
 
@@ -121,9 +121,9 @@ The strongest theological question is whether this disciplined attention is genu
 
 ### Its place among the Five Pillars
 
-In *The Ashen Flame*, Mother Ferishteh names the [Five Pillars](/faith/five-pillars/) during Farah Kianzad's Ash formation: Divine Immanence, Sacred Embodiment, Presence as Purification, the Hierarchy of Love and Consent as Cosmic Principle. She immediately adds that consent is the principle the recruits will spend their careers enforcing, because the other four cannot survive without it.
+In *Leave Her Name Clean*, Farah Kianzad copied out the [Five Pillars](/faith/five-pillars/) at the formation house in Tehran until her hand ached: Immanence, Embodiment, Presence, the Hierarchy of Love and Consent.
 
-This scene establishes several things without supplying a complete scholastic treatise. Presence is a recognised pillar. Its systematic name post-dates Mehr Arahita, as do the formal names of the other pillars. The [*Book of Fire*](/faith/book-of-fire/) contains the first four in something close to their later shape. And no reading of presence can be canonically sound if it destroys consent in practice.
+The passage establishes several things without supplying a complete scholastic treatise. Presence is a recognised pillar. Its systematic name post-dates Mehr Arahita, as do the formal names of the other pillars. The [*Book of Fire*](/faith/book-of-fire/) contains the first four in something close to their later shape. And no reading of presence can be canonically sound if it destroys consent in practice.
 
 The sequence matters. Presence comes after immanence and embodiment because there must be something to attend to and some embodied means of attending. It comes before the hierarchy of love because responsibility built on fantasy is not love. Consent follows as the limit that prevents the act of attending from becoming appropriation.
 
@@ -665,9 +665,9 @@ No. It may produce experiences believers interpret through Divine Immanence, but
 
 Clear-eyed malice. Attention can increase accuracy without producing care. Ateshism must rely on love, consent, law and restraint where presence cannot transform the will.
 
-## Presence in *The Ashen Flame*
+## Presence in *Leave Her Name Clean*
 
-The doctrine enters the novel most clearly through Farah Kianzad's Ash formation. Presence is not decorative spirituality placed beside the investigation; it is part of the investigation's method. Farah must separate what the record establishes from what people need Anousheh's legacy to mean. The same demand applies inwardly: professional vocabulary does not give Farah perfect access to her own motives.
+The doctrine enters the novel most clearly through Farah Kianzad's Ash formation. Presence is not decorative spirituality placed beside the investigation; it is part of the investigation's method. Farah must separate what the record establishes from what people need Anousheh's reputation to mean. The same demand applies inwardly: professional vocabulary does not give Farah perfect access to her own motives.
 
 That makes Presence as Purification structurally important to the novel's concern with evidence and institutional power. A belief designed to expose self-deception is practised by people and organisations capable of using its language to protect themselves. The reader is not asked merely whether the doctrine is beautiful, but whether its institutions remain vulnerable to the truths they train others to face.
 

@@ -54,7 +54,7 @@ cta:
   secondaryHref: "/institutions/ash-ranks/"
 ---
 
-> **Fiction notice:** The Ash Order is a fictional institution in *The Ashen Flame* and the wider Ateshi world.
+> **Fiction notice:** The Ash Order is a fictional institution in *Leave Her Name Clean* and the wider Ateshi world.
 
 The Ash Order investigates religious power within Ateshism. Its concern is not whether a person believes correctly, but what clergy and Temple institutions have done, recorded, funded, concealed or enabled.
 
@@ -135,7 +135,7 @@ Ateshi citizens may regard the Ash with trust, fear or hostility. To request an 
 
 Investigators carry religious authority of their own. Their distinctive marks and formal procedures can encourage testimony, but they can also intimidate. The doctrine of consent applies to Ash methods as much as to the conduct being investigated.
 
-## The Ash Order in *The Ashen Flame*
+## The Ash Order in *Leave Her Name Clean*
 
 Farah Kianzad belongs to this institution. Her work tests its central promise: that no reputation, however sacred, should outrank evidence.
 

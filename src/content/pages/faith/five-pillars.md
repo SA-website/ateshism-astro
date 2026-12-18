@@ -32,7 +32,7 @@ about:
 mentions:
   - name: "Ateshism"
     type: "DefinedTerm"
-    description: "A fictional religion in The Ashen Flame and the Ateshi world."
+    description: "A fictional religion in Leave Her Name Clean and the Ateshi world."
     url: "/faith/what-is-ateshism/"
   - name: "Mehr Arahita"
     type: "Person"
@@ -40,7 +40,7 @@ mentions:
     url: "/faith/mehr-arahita/"
 related: ["/faith/what-is-ateshism/", "/faith/eternal-flame/", "/faith/body/", "/faith/consent/"]
 cta:
-  primaryLabel: "Discover The Ashen Flame"
+  primaryLabel: "Discover Leave Her Name Clean"
   primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Explore the Eternal Flame"
   secondaryHref: "/faith/eternal-flame/"
@@ -50,7 +50,7 @@ The **Five Pillars of Ateshism** are Divine Immanence, Sacred Embodiment, Presen
 
 They are not five unrelated rules. Each is supposed to restrain and complete the others. Ateshi theology becomes most dangerous when one pillar is used without the rest.
 
-> The Five Pillars and Ateshism are fictional elements of *The Ashen Flame*.
+> The Five Pillars and Ateshism are fictional elements of *Leave Her Name Clean*.
 
 ## The Five Pillars at a glance
 
@@ -153,9 +153,9 @@ Different communities emphasise different parts. One congregation may value disc
 
 “Ateshis believe” is therefore only a starting phrase. Doctrine has a formal shape; lived belief has region, class, family, generation and contradiction.
 
-## The Pillars in *The Ashen Flame*
+## The Pillars in *Leave Her Name Clean*
 
-Farah Kianzad learns the pillars as part of Ash formation, but the novel tests them through evidence rather than presenting them as a solved creed. Her work repeatedly returns to the same question: can an institution enforce consent when the person accused of crossing it has already been made sacred by public love?
+Farah Kianzad copies out the pillars at the formation house in Tehran, but the novel tests them through evidence rather than presenting them as a solved creed. Her work repeatedly returns to the same question: can an institution enforce consent when the person accused of crossing it has already been made sacred by public love?
 
 The answer depends on more than whether the institution has the correct words in its books.
 

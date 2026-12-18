@@ -1,8 +1,8 @@
 ---
 title: "What Is Ateshism?"
-seoTitle: "Ateshism: The Fictional Religion in The Ashen Flame"
-description: "Explore Ateshism, the fictional religion in The Ashen Flame—its Eternal Flame, five pillars, sacred books, worship and priesthood."
-summary: "Ateshism is the fictional, Flame-centred religion at the heart of The Ashen Flame: a faith of divine presence, sacred embodiment, disciplined attention, love and consent."
+seoTitle: "Ateshism: The Fictional Religion in Leave Her Name Clean"
+description: "Explore Ateshism, the fictional religion in Leave Her Name Clean—its Eternal Flame, five pillars, sacred books, worship and priesthood."
+summary: "Ateshism is the fictional, Flame-centred religion at the heart of Leave Her Name Clean: a faith of divine presence, sacred embodiment, disciplined attention, love and consent."
 permalink: "/faith/what-is-ateshism/"
 section: "faith"
 pageType: "article"
@@ -21,8 +21,8 @@ secondaryKeywords:
   - "Ateshism"
   - "Ateshism beliefs"
   - "Ateshi religion"
-  - "fictional religion in The Ashen Flame"
-  - "religion in The Ashen Flame"
+  - "fictional religion in Leave Her Name Clean"
+  - "religion in Leave Her Name Clean"
 searchIntent: "entity-definition"
 schemaType: "Article"
 breadcrumbs:
@@ -35,14 +35,14 @@ breadcrumbs:
 about:
   - name: "Ateshism"
     type: "DefinedTerm"
-    description: "A fictional religion in The Ashen Flame and the wider Ateshi world."
+    description: "A fictional religion in Leave Her Name Clean and the wider Ateshi world."
     url: "/faith/what-is-ateshism/"
 mentions:
   - name: "Mehr Arahita"
     type: "Person"
     description: "The fictional First Witness associated with the founding of Ateshism."
     url: "/faith/mehr-arahita/"
-  - name: "The Ashen Flame"
+  - name: "Leave Her Name Clean"
     type: "Book"
     description: "A novel by Alexei Sassani set in the fictional Ateshi world."
     url: "/books/leave-her-name-clean/"
@@ -52,13 +52,13 @@ related:
   - "/faith/mehr-arahita/"
   - "/institutions/rose-mothers/"
 cta:
-  primaryLabel: "Discover The Ashen Flame"
+  primaryLabel: "Discover Leave Her Name Clean"
   primaryHref: "/books/leave-her-name-clean/"
   secondaryLabel: "Explore the Five Pillars"
   secondaryHref: "/faith/five-pillars/"
 ---
 
-> **Fiction notice:** Ateshism is a fictional religion created for *The Ashen Flame* and the wider Ateshi world. It is not a real-world faith.
+> **Fiction notice:** Ateshism is a fictional religion created for *Leave Her Name Clean* and the wider Ateshi world. It is not a real-world faith.
 
 Ateshism is a monotheistic religion built around the belief that the Divine is not remote from creation but present within it. Ateshis use the **Eternal Flame** as their central sign of that presence: not as a god, and not as an object of worship, but as an image of light, transformation and a fire that can be shared without being diminished.
 
@@ -132,7 +132,7 @@ Ateshi temples are not understood as the only places where the Divine is present
 
 The [Ash Order](/institutions/ash-order/) exists separately to investigate religious power. Ash Mothers are trained in theology, evidence, interviewing, institutional procedure and the limits of authority. Their tattoos record ordination, rank and service. They are not an ordinary police force; their jurisdiction concerns the institutions and people of the faith.
 
-The separation is meant to stop pastoral reverence from becoming immunity. It does not guarantee success. *The Ashen Flame* begins with an Ash Mother confronting the distance between an accountability system's ideals and what powerful institutions may prefer not to examine.
+The separation is meant to stop pastoral reverence from becoming immunity. It does not guarantee success. *Leave Her Name Clean* begins with an Ash Mother confronting the distance between an accountability system's ideals and what powerful institutions may prefer not to examine.
 
 ## The body, gender and religious authority
 
@@ -152,19 +152,19 @@ Ateshism's own scholars therefore argue over whether consent can be certified, h
 
 The faith is not presented as a utopia. Its ideals matter precisely because its believers and institutions can betray them.
 
-## Ateshism in *The Ashen Flame*
+## Ateshism in *Leave Her Name Clean*
 
 *Leave Her Name Clean* opens in Samarkand in February 2023, when **Farah Kianzad**, an Ash Mother, is called to a canal where a dead man is carrying her own letter. The woman he wrote about is Anousheh Vardani, one of Ateshism's most loved modern figures, who is forty days from being enthroned on the High Council. Farah's childhood in Tehran runs through the book.
 
 The religion is not background decoration. Its theology determines what people recognise as evidence, authority, love, violation and truth. Farah's investigation asks what happens when a civilisation possesses sophisticated language for accountability but may still be unwilling to apply it to the women it venerates.
 
-[Discover *The Ashen Flame*](/books/leave-her-name-clean/) or continue with [The Five Pillars of Ateshism](/faith/five-pillars/).
+[Discover *Leave Her Name Clean*](/books/leave-her-name-clean/) or continue with [The Five Pillars of Ateshism](/faith/five-pillars/).
 
 ## Frequently asked questions
 
 ### Is Ateshism a real religion?
 
-No. Ateshism is a fictional religion created by Alexei Sassani for *The Ashen Flame* and the wider Ateshi world. It draws on questions found across real histories of religion and power, but its founder, scriptures, institutions and alternate history are invented.
+No. Ateshism is a fictional religion created by Alexei Sassani for *Leave Her Name Clean* and the wider Ateshi world. It draws on questions found across real histories of religion and power, but its founder, scriptures, institutions and alternate history are invented.
 
 ### Do Ateshis worship fire?
 
@@ -178,6 +178,6 @@ Mehr Arahita is remembered as its founding witness. Ateshi tradition calls her t
 
 It has historically been led by women, particularly Rose Mothers, but the status of male ordination is an active theological and institutional debate in the modern setting.
 
-### When is *The Ashen Flame* set?
+### When is *Leave Her Name Clean* set?
 
 The novel is set in February 2023 and looks back to Farah's Tehran childhood, in an alternate world shaped by more than a millennium of Ateshi history.
