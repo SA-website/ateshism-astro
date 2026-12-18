@@ -90,7 +90,7 @@ Farah's Persian accent and Tehran training follow her to Khorasan. People can he
 
 ## Isfahan
 
-Isfahan is a major university, transport and institutional centre. Farah travels there in 1999 on an electric main-line express from Tehran.
+Isfahan is a major university, transport and institutional centre.
 
 The city combines historic qanat infrastructure and windcatchers with trams, underground transport, postwar estates, hospitals and Temple investment offices. Old water routes can preserve strips of garden where heavy modern building is impractical.
 

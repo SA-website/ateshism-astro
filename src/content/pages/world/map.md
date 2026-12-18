@@ -128,7 +128,7 @@ The map should not imply that every area within a member state is uniformly Ates
 The first story layer should include:
 
 - **Tehran** — Farah's childhood home;
-- **Isfahan** — university and Ash formation context;
+- **Isfahan** — university and institutional centre;
 - **Tus** — Khorasan's provincial capital and rail connection;
 - **Dargaz** — Farah's first Ash posting;
 - **Samarkand** — the Sogdian city where the novel is set;
